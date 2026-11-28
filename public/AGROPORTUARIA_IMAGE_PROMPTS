@@ -1,0 +1,115 @@
+# Agroportuaria — Prompts para generar las 3 pantallas como imagen (ChatGPT)
+
+No hace falta adjuntar ningún spec: cada prompt es autosuficiente.
+
+## Cómo usarlos
+
+1. Usá **el mismo chat** para las 3 imágenes y generalas **en orden** (1, 2, 3). Así ChatGPT mantiene el mismo estilo.
+2. Desde la segunda imagen, agregá al final: *"Mantené exactamente el mismo estilo visual, colores y tipografía que la imagen anterior."*
+3. Si algún texto sale con errores (los modelos de imagen suelen fallar en letra chica), pedí: *"Regenerá la misma imagen corrigiendo estos textos: …"* y pegá los textos correctos.
+4. Si querés la pantalla dentro de un teléfono para la presentación, agregá: *"Mostrala dentro de un smartphone moderno sin marca, vista frontal, sobre fondo claro liso."*
+
+---
+
+## Prompt 1 — Pantalla de ingreso (CTG o QR de CPE)
+
+```
+Generá una imagen de una pantalla de app móvil (mockup de interfaz), vista frontal, formato vertical 9:19.5, sin marco de teléfono, calidad de presentación, nítida, con todo el texto en español, correcto y legible.
+
+ESTILO VISUAL: diseño moderno, claro y aireado con estética "Liquid Glass" del iOS reciente: tarjetas de vidrio translúcido con desenfoque, bordes finos de luz, reflejos suaves y esquinas muy redondeadas, flotando sobre un fondo con degradé suave (menta muy claro arriba, blanco azulado al medio, durazno muy suave abajo) con manchas de color difusas en verde-agua, verde menta y naranja pastel. Tipografía sans-serif limpia tipo Inter. Texto principal en azul marino oscuro. Color de marca: verde agro (#0B7B4D) para el botón principal. Acentos en verde-agua y naranja. Sin marcas reales ni logos de terceros.
+
+CONTENIDO DE LA PANTALLA "INGRESO", de arriba hacia abajo:
+- Barra de estado del teléfono arriba (hora 9:41, señal, batería).
+- Encabezado: ícono pequeño de camión y la palabra "Agroportuaria" en verde a la izquierda; a la derecha un botón circular de vidrio con un signo de pregunta.
+- Título grande en azul marino: "Iniciá tu viaje".
+- Subtítulo gris: "Escaneá el QR de tu CPE o ingresá el número de CTG."
+- Tarjeta grande de vidrio tintada de verde: en el centro un círculo de vidrio con un ícono de escáner de código QR, debajo el texto "Escanear QR de la CPE" y un botón verde en forma de píldora, ancho completo, con texto blanco "Abrir cámara".
+- Separador fino con la letra "o" en el centro.
+- Tarjeta de vidrio claro con: etiqueta pequeña "NÚMERO DE CTG", un campo de texto de vidrio con el texto de ejemplo "Ej.: 12345678" en tipografía monoespaciada, un botón de vidrio en píldora "Buscar viaje" y un texto de ayuda pequeño "Lo encontrás en tu Carta de Porte Electrónica."
+- Abajo, centrado, una píldora de vidrio con un puntito verde-agua y el texto "Conexión en tiempo real con el puerto".
+
+Ambiente: limpio, confiable, tecnológico y agro-logístico. Sombras muy suaves y difusas. Sin elementos extra ni texto adicional.
+```
+
+---
+
+## Prompt 2 — Pantalla de datos del viaje
+
+```
+Generá una imagen de una pantalla de app móvil (mockup de interfaz), vista frontal, formato vertical 9:19.5, sin marco de teléfono, calidad de presentación, nítida, con todo el texto en español, correcto y legible.
+
+ESTILO VISUAL: diseño moderno, claro y aireado con estética "Liquid Glass" del iOS reciente: tarjetas de vidrio translúcido con desenfoque, bordes finos de luz, reflejos suaves y esquinas muy redondeadas, flotando sobre un fondo con degradé suave (menta muy claro arriba, blanco azulado al medio, durazno muy suave abajo) con manchas de color difusas en verde-agua, verde menta y naranja pastel. Tipografía sans-serif limpia tipo Inter. Texto principal en azul marino oscuro. Botón principal en verde agro (#0B7B4D) con texto blanco. Acentos en verde-agua y naranja. Sin marcas reales ni logos de terceros.
+
+CONTENIDO DE LA PANTALLA "DATOS DEL VIAJE", de arriba hacia abajo:
+- Barra de estado del teléfono (hora 9:41, señal, batería).
+- Barra superior flotante de vidrio: flecha de volver a la izquierda, título "Datos del viaje" y a la derecha una pequeña píldora con el número "12345678" en tipografía monoespaciada.
+- Banner de vidrio tintado de verde claro con un círculo con tilde y el texto "Viaje validado con el puerto" y debajo "Turno confirmado".
+- Tarjeta destacada de vidrio con borde fino verde-agua: etiqueta "TURNO ASIGNADO", fecha grande "29/11/2026", horario "08:00 – 09:00", dos chips "Soja" (verde claro) y "30.000 kg" (verde-agua claro), y la nota pequeña "Si surge un imprevisto, podés reprogramar el turno desde la app."
+- Tarjeta de vidrio "Carga" con cuadrícula de 2x2 de etiqueta y valor: "Tipo de grano" → "Soja"; "Peso declarado" → "30.000 kg"; "N.º de CPE" → "2026-0001234567"; "N.º de CTG" → "12345678".
+- Tarjeta de vidrio "Recorrido": línea vertical con dos puntos: "ORIGEN" → "Pergamino, Buenos Aires" y "DESTINO" → "Puerto Gran Rosario — Terminal Demo"; abajo una píldora "96 km · aprox. 1 h 14 min".
+- Tarjeta de vidrio "Vehículo y chofer" (cuadrícula 2x2): "Chofer" → "Juan Pérez"; "Transportista" → "Transportes del Litoral S.R.L."; "Patente chasis" → "AB 123 CD"; "Patente acoplado" → "EF 456 GH". (Esta tarjeta puede verse cortada por la barra inferior.)
+- Barra inferior flotante de vidrio en forma de píldora grande, con margen respecto de los bordes: a la izquierda un botón de texto naranja "Reprogramar turno" y a la derecha un botón verde en píldora con ícono de play y el texto blanco "Iniciar viaje". Debajo, texto pequeño gris: "Compartimos tu ubicación solo durante el viaje."
+
+Ambiente: limpio, confiable, tecnológico y agro-logístico. Sombras muy suaves y difusas. Sin elementos extra ni texto adicional.
+```
+
+---
+
+## Prompt 3 — Pantalla de viaje en curso (mapa)
+
+```
+Generá una imagen de una pantalla de app móvil (mockup de interfaz), vista frontal, formato vertical 9:19.5, sin marco de teléfono, calidad de presentación, nítida, con todo el texto en español, correcto y legible.
+
+ESTILO VISUAL: diseño moderno, claro y aireado con estética "Liquid Glass" del iOS reciente: paneles de vidrio translúcido con desenfoque, bordes finos de luz, reflejos suaves y esquinas muy redondeadas, flotando sobre un mapa. Tipografía sans-serif limpia tipo Inter. Texto principal en azul marino oscuro. Color de marca: verde agro. Acentos en verde-agua y naranja. Sin marcas reales ni logos de terceros (no usar logos de Google ni de otras apps de mapas).
+
+CONTENIDO DE LA PANTALLA "VIAJE EN CURSO":
+- Fondo: mapa a pantalla completa en estilo claro, tipo app de navegación (calles grises suaves, zonas verdes claras, agua celeste, sin etiquetas legibles de marcas). Una ruta gruesa verde-agua con contorno blanco que va desde abajo-izquierda hacia el puerto arriba-derecha; el tramo ya recorrido en verde más oscuro.
+- Sobre la ruta: un marcador de camión (círculo azul marino con ícono de camión blanco y un halo suave) cerca del primer tercio; cuatro puntos de control numerados del 1 al 4 (el 1 verde con tilde, el 2 naranja, el 3 y el 4 grises); y al final de la ruta un pin verde con ícono de puerto/silo. Alrededor del puerto, un círculo translúcido verde-agua con borde discontinuo que indica la "última milla".
+- Barra de estado del teléfono arriba (hora 9:41).
+- Barra superior flotante de vidrio: flecha de volver, el texto "Hacia Terminal Demo" y una píldora verde claro con un puntito "En ruta".
+- Debajo, a la derecha, una tarjeta de vidrio con: puntito verde-agua y "Tiempo real", luego en grande "1 h 14 min", y abajo en pequeño "Llegada estimada 09:02 · 96 km".
+- Dos botones circulares de vidrio a la derecha, sobre el panel inferior: capas y centrar ubicación.
+- Panel inferior de vidrio translúcido (bottom sheet) con esquinas superiores muy redondeadas y una manija blanca arriba, que deja ver el mapa desenfocado detrás. Contiene: una barra de progreso fina (verde sobre gris claro) a ~22 %; la etiqueta "PRÓXIMO CONTROL" y debajo "Peaje Km 41 · 18 min"; un botón de vidrio en píldora con borde de luz que dice "Compartir ubicación".
+
+Ambiente: limpio, confiable, tecnológico y agro-logístico. Sombras muy suaves y difusas. Sin elementos extra ni texto adicional.
+```
+
+---
+
+## Prompt 4 — Cambiar turno (bottom sheet sobre el mapa)
+
+```
+Generá una imagen de una pantalla de app móvil (mockup de interfaz), vista frontal, formato vertical 9:19.5, sin marco de teléfono, calidad de presentación, nítida, con todo el texto en español, correcto y legible.
+
+ESTILO VISUAL: diseño moderno, claro y aireado con estética "Liquid Glass" del iOS reciente: paneles y tarjetas de vidrio translúcido con desenfoque, bordes finos de luz, reflejos suaves y esquinas muy redondeadas. Tipografía sans-serif limpia tipo Inter. Texto principal en azul marino oscuro. Color de marca: verde agro (#0B7B4D) para el botón principal y los elementos seleccionados. Acentos en verde-agua y naranja pastel. Sin marcas reales ni logos de terceros.
+
+ESCENA: una hoja inferior de vidrio (bottom sheet) "Cambiar turno" abierta sobre la pantalla de un mapa de viaje. El mapa, en estilo claro tipo app de navegación (calles grises suaves, zonas verdes claras, una ruta verde-agua con contorno blanco), se ve desenfocado y apenas velado en blanco en el 15 % superior de la pantalla, y también a través del vidrio translúcido del panel. El panel ocupa cerca del 85 % de la altura, con esquinas superiores muy redondeadas y una manija blanca arriba.
+
+CONTENIDO DEL PANEL, de arriba hacia abajo:
+- Fila de título: "Cambiar turno" en grande, azul marino, a la izquierda; a la derecha un botón circular de vidrio con una "X".
+- Banner de vidrio tintado de naranja pastel, con ícono de triángulo de advertencia: "Turno actual: sáb 29/11 · 10:00–12:00" (en negrita) y debajo "Con la demora llegarías cerca de las 13:10."
+- Pregunta "¿Qué pasó?" en negrita, y debajo chips en forma de píldora: "Falla mecánica" (seleccionado: relleno verde agro con texto blanco), "Accidente", "Ruta cortada", "Demora en carga", "Otro" (los demás de vidrio claro con borde fino de luz y texto azul marino). Los chips se acomodan en tres filas.
+- Etiqueta "Detalle" con la palabra "(opcional)" en gris, y un campo de texto de vidrio con el texto de ejemplo "Ej.: pinchadura, esperando auxilio" en gris.
+- Fila con "Franjas disponibles" en negrita a la izquierda y "sáb 29/11 · Terminal Demo" en gris pequeño a la derecha.
+- Tres opciones de franja horaria, cada una una tarjeta de vidrio con radio a la izquierda:
+  1) SELECCIONADA: radio verde marcado, "12:00 – 14:00" en negrita, una insignia verde agro con texto blanco "Recomendada", debajo "3 lugares libres · 70 % ocupada" y una barra de progreso fina verde al 70 %. Tarjeta con borde verde-agua y tinte verde muy claro.
+  2) "14:00 – 16:00", radio vacío, "8 lugares libres · 45 % ocupada" y barra de progreso fina verde al 45 %.
+  3) DESHABILITADA, atenuada y con menos opacidad: "16:00 – 18:00", radio gris vacío y debajo "Completa".
+- Al pie, dos botones en píldora: "Cancelar" (vidrio con borde de luz, texto azul marino) y "Confirmar 12:00 – 14:00" (verde agro sólido, texto blanco en negrita, más ancho que el otro).
+
+Ambiente: limpio, confiable, tecnológico y agro-logístico. Sombras muy suaves y difusas. Sin elementos extra ni texto adicional.
+```
+
+Notas:
+- Los horarios del turno actual (10:00–12:00) vienen de la captura de referencia. Los datos mock de las otras pantallas usan 08:00 – 09:00; si querés que coincidan en la presentación, cambiá los horarios en este prompt.
+- Esta hoja es la versión visual de "Reprogramar turno" de las pantallas 2 y 3.
+
+---
+
+## Variante opcional — Pantalla 3 con el panel expandido
+
+Para mostrar más detalle del viaje en la presentación, pedí una segunda versión:
+
+```
+Generá la misma pantalla de viaje en curso, con el mismo estilo exacto, pero con el panel inferior de vidrio expandido hasta cubrir el 85 % de la pantalla, mostrando el mapa solo en la parte de arriba. Dentro del panel, de arriba hacia abajo: una franja verde claro "Llegás dentro de tu franja"; una tarjeta "Puntos de control" con timeline vertical de 4 pasos: "Salida — Pergamino" 07:46 (completado, verde con tilde), "Peaje Km 41" est. 08:20 (siguiente, naranja), "Acceso Gran Rosario" est. 08:45 (gris), "Última milla — Ingreso al puerto" est. 09:02 (gris); y una tarjeta "Última milla" con la píldora "Aún no iniciada" y el texto "Vas a recibir instrucciones de ingreso al acercarte". Abajo, botones de vidrio "Reprogramar turno" (texto naranja) y "Reportar imprevisto".
+```
