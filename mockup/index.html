@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agropecuaria · Abastecimiento portuario</title>
+<meta name="description" content="Mockup de plataforma portuaria: tráfico de camiones hacia los puertos del Gran Rosario, con datos abiertos y filtros por cosecha.">
+<link rel="icon" type="image/svg+xml" href="assets/logo-agropecuaria.svg">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/identity.css">
+</head>
+<body>
+
+<!-- ============================ TOP BAR ============================ -->
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><img src="assets/logo-agropecuaria.svg" width="48" height="48" alt=""></div>
+    <div class="brand-text">
+      <a class="back-landing" href="../index.html">Volver a Agroportuaria</a>
+      <h1>Agropecuaria <span>Gran Rosario</span></h1>
+      <p id="campaign-label">Operación del puerto · datos simulados</p>
+    </div>
+  </div>
+
+  <div class="clock-box">
+    <div class="clock" id="clock">04:00</div>
+    <div class="clock-meta">
+      <span id="sim-date">20/01/2026</span>
+      <span id="sim-day">Día 1</span>
+    </div>
+    <div class="daybar"><i id="daybar-fill"></i></div>
+  </div>
+
+  <div class="kpis" id="kpis">
+    <div class="kpi"><b id="kpi-route">0</b><span id="kpi-route-l">en ruta</span></div>
+    <div class="kpi warn"><b id="kpi-queue">0</b><span id="kpi-queue-l">en cola</span></div>
+    <div class="kpi"><b id="kpi-unload">0</b><span id="kpi-unload-l">descargando</span></div>
+    <div class="kpi"><b id="kpi-empty">0</b><span id="kpi-empty-l">vacíos retorno</span></div>
+    <div class="kpi"><b id="kpi-tons">0</b><span id="kpi-tons-l">t en sistema</span></div>
+    <div class="kpi ok"><b id="kpi-delivered">0</b><span id="kpi-delivered-l">t entregadas</span></div>
+  </div>
+
+  <div class="sim-controls">
+    <button class="btn primary" id="btn-play" title="Pausa / continuar">❚❚</button>
+    <label class="ctl">
+      <span>Velocidad</span>
+      <select id="sel-speed">
+        <option value="60" selected>60×</option>
+        <option value="180">180×</option>
+        <option value="480">480×</option>
+        <option value="1800">1800×</option>
+      </select>
+    </label>
+    <label class="ctl">
+      <span>Camiones/día</span>
+      <input type="range" id="rng-volume" min="1000" max="9000" step="250" value="5000">
+      <b id="lbl-volume">5000</b>
+    </label>
+    <button class="btn" id="btn-peak" title="Salta al pico de la mañana">⏱ Pico</button>
+    <button class="btn" id="btn-reset" title="Reinicia la simulación">↺</button>
+  </div>
+</header>
+
+<!-- ============================ LAYOUT ============================ -->
+<main class="layout">
+
+  <!-- ---------------------------- PANEL IZQ ---------------------------- -->
+  <aside class="panel panel-left" id="panel-left">
+    <section class="pblock">
+      <h2>Terminal operada <small id="port-summary"></small></h2>
+      <div class="port-list" id="port-list"></div>
+      <div class="hint">Clic en un puerto para ir a su puerta.</div>
+    </section>
+
+    <section class="pblock gate" id="gate-block">
+      <h2>Acceso al puerto <small id="gate-name"></small></h2>
+      <div class="gate-kpis" id="gate-kpis"></div>
+      <div class="gate-bar-wrap">
+        <div class="gate-bar-label"><span>ocupación de la playa de espera</span><b id="gate-occ">0%</b></div>
+        <div class="gate-bar"><i id="gate-occ-bar" style="width:0"></i></div>
+      </div>
+      <div class="gate-meta" id="gate-meta"></div>
+    </section>
+
+    <section class="pblock">
+      <h2>Cosecha <small id="crop-summary"></small></h2>
+      <div class="chips" id="crop-chips"></div>
+      <div class="hint">Mostrando todas las cosechas por defecto. Filtrá para ver sólo una.</div>
+    </section>
+
+    <section class="pblock">
+      <h2>Estado del viaje</h2>
+      <div class="chk-grid" id="status-checks"></div>
+    </section>
+
+    <section class="pblock">
+      <h2>Origen de la carga</h2>
+      <div class="sel-grid">
+        <label>Provincia
+          <select id="sel-prov"><option value="">Todas</option></select>
+        </label>
+        <label>Departamento
+          <select id="sel-dept"><option value="">Todos</option></select>
+        </label>
+        <label>Municipio
+          <select id="sel-muni"><option value="">Todos</option></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="pblock">
+      <h2>Capas del mapa</h2>
+      <div class="chk-grid" id="layer-checks"></div>
+    </section>
+  </aside>
+
+  <!-- ------------------------------ MAPA ------------------------------ -->
+  <section class="map-wrap">
+    <div id="map"></div>
+
+    <div class="map-tools">
+      <button class="mbtn" id="btn-view" title="Vista del puerto / región completa">⛶</button>
+      <button class="mbtn" id="btn-jam" title="Ir al peor cuello de botella">⚠</button>
+      <button class="mbtn" id="btn-style" title="Fondo del mapa">🗺</button>
+      <button class="mbtn" id="btn-zin" title="Acercar">+</button>
+      <button class="mbtn" id="btn-zout" title="Alejar">−</button>
+    </div>
+
+    <div class="view-tag" id="view-tag">Vista puerto · San Lorenzo</div>
+
+    <div class="map-legend" id="map-legend">
+      <div class="lg-title">Granos destinados a este puerto</div>
+      <div class="lg-crops" id="lg-crops"></div>
+      <div class="lg-sep"></div>
+      <div class="lg-line"><i class="sw sw-flow"></i> Flujo de tránsito (densidad)</div>
+      <div class="lg-line"><i class="sw sw-jam"></i> Retención / embotellamiento</div>
+      <div class="lg-line"><i class="sw sw-empty"></i> Camión vacío (retorno)</div>
+      <div class="lg-sep"></div>
+      <div class="lg-line" id="lg-base">Fondo: vectorial (offline)</div>
+    </div>
+
+    <div class="map-toast" id="map-toast"></div>
+  </section>
+
+  <!-- ---------------------------- PANEL DER ---------------------------- -->
+  <aside class="panel panel-right">
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="gate">Puerto</button>
+      <button class="tab" data-tab="jam">Accesos</button>
+      <button class="tab" data-tab="flow">Llegadas</button>
+      <button class="tab" data-tab="data">Datos abiertos</button>
+    </nav>
+
+    <!-- TAB PUERTO -->
+    <div class="tabpane active" id="tab-gate">
+      <div class="port-hero" id="port-hero">
+        <div class="port-hero-top">
+          <b id="hero-name">Puerto San Lorenzo</b>
+          <span class="badge" id="hero-state">OPERATIVO</span>
+        </div>
+        <div class="port-hero-sub" id="hero-sub">export · Santa Fe · San Lorenzo</div>
+      </div>
+
+      <section id="supply-panel" aria-label="Abastecimiento del puerto"></section>
+      <div class="kpi-strip" id="gate-kpis-right"></div>
+
+      <h3 class="ph">La puerta: llegar vs. despachar <small>camiones/hora</small></h3>
+      <canvas class="chart" id="chart-gate-hourly" height="140"></canvas>
+
+      <h3 class="ph">Cola en la puerta a lo largo del día <small>camiones</small></h3>
+      <canvas class="chart" id="chart-gate-queue" height="130"></canvas>
+
+      <h3 class="ph">Requisitos publicados por el puerto</h3>
+      <div class="reqs" id="gate-reqs"></div>
+
+      <h3 class="ph">Carga declarada recibida hoy</h3>
+      <div class="declared" id="gate-declared"></div>
+    </div>
+
+    <!-- TAB EMBOTELLAMIENTO -->
+    <div class="tabpane" id="tab-jam">
+      <div class="kpi-strip" id="jam-kpis"></div>
+      <h3 class="ph">Ranking de puertos por retención</h3>
+      <div class="jam-list" id="jam-list"></div>
+      <h3 class="ph">Tramos más congestionados</h3>
+      <div class="edge-list" id="edge-list"></div>
+    </div>
+
+    <!-- TAB 2 -->
+    <div class="tabpane" id="tab-flow">
+      <h3 class="ph">Llegadas vs. despacho por hora <small>camiones/h</small></h3>
+      <canvas class="chart" id="chart-hourly" height="150"></canvas>
+      <h3 class="ph">Camiones esperando ser atendidos</h3>
+      <canvas class="chart" id="chart-waiting" height="130"></canvas>
+      <h3 class="ph">Mix de cosechas en tránsito</h3>
+      <canvas class="chart" id="chart-mix" height="150"></canvas>
+      <h3 class="ph">Origen de la carga (top municipios)</h3>
+      <canvas class="chart" id="chart-origins" height="150"></canvas>
+    </div>
+
+    <!-- TAB 3 -->
+    <div class="tabpane" id="tab-data">
+      <div class="ds-card">
+        <div class="ds-head">
+          <b>Datasets abiertos</b>
+          <span class="badge">CC-BY 4.0</span>
+        </div>
+        <p class="ds-desc">El mismo motor que mueve el mapa publica los datos de carga y tránsito. Descargá en CSV / GeoJSON para usarlos en la app real.</p>
+        <div class="ds-list" id="ds-list"></div>
+        <div class="ds-actions">
+          <button class="btn" data-dl="csv-resumen">⬇ Resumen de carga (CSV)</button>
+          <button class="btn" data-dl="csv-colas">⬇ Colas por puerto (CSV)</button>
+          <button class="btn" data-dl="geojson">⬇ Camiones en vivo (GeoJSON)</button>
+          <button class="btn" data-dl="csv-muni">⬇ Producción municipal (CSV)</button>
+        </div>
+      </div>
+      <div class="ds-preview">
+        <div class="ds-preview-head">
+          <b id="ds-title">Vista previa</b>
+          <span id="ds-count"></span>
+        </div>
+        <div class="table-wrap"><table id="ds-table"></table></div>
+      </div>
+      <div class="ds-meta">
+        <h3 class="ph">Metadatos del dataset</h3>
+        <pre id="ds-metadata"></pre>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- ============================ TIMELINE ============================ -->
+<footer class="timeline">
+  <div class="tl-head">
+    <b>Línea de tiempo del día</b>
+    <span id="tl-hint">Clic para saltar a una hora</span>
+  </div>
+  <canvas id="chart-timeline" height="86"></canvas>
+</footer>
+
+<div class="toast-wrap" id="toast-wrap"></div>
+
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/geo.js"></script>
+<script src="assets/js/sim.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/export.js"></script>
+<script src="assets/js/supply.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

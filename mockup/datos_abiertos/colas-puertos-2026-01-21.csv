@@ -1,0 +1,16 @@
+﻿puerto,tipo,provincia,camiones_en_cola,retencion_en_ruta,espera_total_camiones,capacidad_max_cola,ocupacion_pct,espera_prom_min,servicio_camiones_h,despachados_hoy,toneladas_hoy,lat,lng
+Puerto San Lorenzo,export,Santa Fe,156,13,169,500,34,114,38,662,16528,-32.7219,-60.7296
+Puerto San Martín,export,Santa Fe,28,153,181,400,45,44,30,484,12099,-32.5596,-60.7419
+Puerto de Rosario,zonal,Santa Fe,21,0,21,350,6,53,45,763,19049,-32.956,-60.633
+Puerto Malabrigo,export,Santa Fe,14,0,14,250,6,50,14,221,5535,-32.5895,-60.876
+Planta Cañada de Gómez,molino,Santa Fe,0,0,0,240,0,5,26,325,7988,-32.172,-61.482
+Planta Pergamino,molino,Santa Fe,0,0,0,200,0,3,26,246,6035,-33.908,-60.562
+Planta Venado Tuerto,molino,Santa Fe,0,0,0,180,0,7,18,217,5359,-33.757,-61.962
+Centro de recepción Murphy,centro,Santa Fe,0,0,0,140,0,6,14,187,4731,-33.113,-61.18
+Centro de recepción Rufino,centro,Santa Fe,0,0,0,110,0,16,9,118,2946,-33.924,-61.409
+Centro de recepción Casilda,centro,Santa Fe,8,0,8,100,8,58,8,132,3298,-33.03,-61.18
+Centro de recepción Coronda,centro,Santa Fe,3,0,3,100,3,48,8,117,2981,-31.942,-60.926
+Centro de recepción San Genaro,centro,Santa Fe,10,0,10,90,11,53,7,104,2546,-32.374,-61.359
+Centro de recepción Elortondo,centro,Santa Fe,11,0,11,80,14,80,6,90,2167,-32.09,-61.076
+Centro de recepción Tostado,centro,Santa Fe,17,0,17,80,21,76,6,89,2321,-33.59,-61.66
+Centro de recepción Armstrong,centro,Santa Fe,5,0,5,80,6,47,6,92,2294,-32.823,-61.876

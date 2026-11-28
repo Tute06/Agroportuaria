@@ -1,0 +1,21 @@
+{
+  "dataset": "puertos-gran-rosario-trafico-camiones",
+  "version": "0.1-mockup",
+  "licencia": "CC-BY 4.0",
+  "actualizacion": "tiempo real (mockup)",
+  "cobertura": {
+    "provincia": "Santa Fe",
+    "municipios": 25,
+    "puertos": 15
+  },
+  "geodesia": "EPSG:4326 (WGS84)",
+  "campos": {
+    "cosecha": "soja | maiz | trigo | sorgo | girasol | cebada",
+    "toneladas": "toneladas declaradas por el camionero",
+    "espera_min": "minutos de espera en cola",
+    "municipio_origen": "municipio de origen de la carga",
+    "puerto_destino": "puerto de destino",
+    "provincia": "provincia de origen",
+    "estado": "ruta | cola | descarga | retorno"
+  }
+}

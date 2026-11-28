@@ -1,0 +1,1235 @@
+﻿cosecha,municipio_origen,departamento,provincia,puerto_destino,viajes,toneladas,espera_prom_min
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción Casilda,2,52,45
+Maíz,Rosario,Rosario,Santa Fe,Puerto San Martín,2,58,0
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Murphy,9,218,6
+Trigo,Casilda,Caseros,Santa Fe,Centro de recepción Murphy,1,31,2
+Trigo,Chovet,San Lorenzo,Santa Fe,Puerto San Martín,3,70,19
+Girasol,Murphy,Castellanos,Santa Fe,Puerto de Rosario,3,71,9
+Soja,Firmat,General López,Santa Fe,Centro de recepción Coronda,2,44,34
+Cebada,Chovet,San Lorenzo,Santa Fe,Puerto de Rosario,2,61,0
+Soja,Pueblo San José,Iriondo,Santa Fe,Puerto San Martín,4,100,19
+Trigo,Rosario,Rosario,Santa Fe,Planta Cañada de Gómez,4,90,5
+Soja,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,24,602,74
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Murphy,5,117,5
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción Armstrong,2,50,9
+Maíz,Pueblo San José,Iriondo,Santa Fe,Puerto San Martín,2,42,27
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,8,193,79
+Maíz,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,1,21,0
+Soja,Coronda,Coronda,Santa Fe,Puerto de Rosario,8,189,63
+Soja,Casilda,Caseros,Santa Fe,Puerto de Rosario,13,326,40
+Trigo,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,3,81,36
+Trigo,Casilda,Caseros,Santa Fe,Centro de recepción Armstrong,1,27,0
+Trigo,Murphy,Castellanos,Santa Fe,Puerto de Rosario,4,105,12
+Soja,Santa Fe,La Capital,Santa Fe,Puerto Malabrigo,8,193,19
+Soja,Rosario,Rosario,Santa Fe,Puerto San Lorenzo,8,186,46
+Soja,Murphy,Castellanos,Santa Fe,Puerto de Rosario,15,368,40
+Maíz,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,11,272,45
+Maíz,Salto Grande,Iriondo,Santa Fe,Puerto San Lorenzo,3,76,53
+Cebada,Rosario,Rosario,Santa Fe,Planta Cañada de Gómez,1,22,0
+Sorgo,Salto Grande,Iriondo,Santa Fe,Centro de recepción Casilda,1,20,0
+Soja,San Genaro,Iriondo,Santa Fe,Puerto San Lorenzo,20,507,109
+Soja,Chovet,San Lorenzo,Santa Fe,Puerto de Rosario,3,73,33
+Soja,Gálvez,San Jerónimo,Santa Fe,Puerto San Lorenzo,19,495,131
+Trigo,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,6,157,42
+Girasol,Rosario,Rosario,Santa Fe,Puerto San Martín,2,43,11
+Girasol,Casilda,Caseros,Santa Fe,Puerto de Rosario,6,149,33
+Maíz,Coronda,Coronda,Santa Fe,Puerto Malabrigo,1,30,0
+Girasol,Chovet,San Lorenzo,Santa Fe,Puerto de Rosario,6,157,44
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Casilda,1,30,0
+Cebada,Murphy,Castellanos,Santa Fe,Puerto de Rosario,5,126,26
+Sorgo,Arribeños,General San Martín,Córdoba,Planta Venado Tuerto,2,48,5
+Soja,Murphy,Castellanos,Santa Fe,Puerto San Martín,12,281,40
+Girasol,Wheelwright,Caseros,Santa Fe,Planta Pergamino,4,85,1
+Soja,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,33,839,46
+Soja,Rosario,Rosario,Santa Fe,Puerto Malabrigo,3,76,33
+Girasol,General Roca,General Alvear,Buenos Aires,Planta Pergamino,2,41,3
+Girasol,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Coronda,1,30,0
+Cebada,Casilda,Caseros,Santa Fe,Puerto de Rosario,4,94,47
+Cebada,Rosario,Rosario,Santa Fe,Puerto San Lorenzo,5,139,54
+Maíz,Armstrong,Melero,Santa Fe,Puerto de Rosario,4,104,22
+Sorgo,Casilda,Caseros,Santa Fe,Centro de recepción Murphy,1,31,0
+Maíz,Rosario,Rosario,Santa Fe,Planta Cañada de Gómez,3,81,6
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción Murphy,2,52,1
+Girasol,Gálvez,San Jerónimo,Santa Fe,Puerto de Rosario,3,77,31
+Trigo,Justiniano Posse,General San Martín,Córdoba,Planta Cañada de Gómez,4,103,2
+Girasol,Chovet,San Lorenzo,Santa Fe,Puerto San Martín,1,24,0
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,13,344,37
+Soja,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,14,339,76
+Soja,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,8,200,21
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,13,326,49
+Soja,Armstrong,Melero,Santa Fe,Puerto de Rosario,13,323,54
+Soja,Rosario,Rosario,Santa Fe,Puerto San Martín,3,71,20
+Sorgo,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,2,59,0
+Maíz,Murphy,Castellanos,Santa Fe,Puerto de Rosario,2,56,44
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción Murphy,3,63,3
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,2,57,27
+Trigo,Pueblo San José,Iriondo,Santa Fe,Puerto de Rosario,1,24,0
+Girasol,Pueblo San José,Iriondo,Santa Fe,Puerto San Lorenzo,2,50,88
+Sorgo,Santa Fe,La Capital,Santa Fe,Puerto San Martín,1,23,0
+Trigo,Casilda,Caseros,Santa Fe,Puerto de Rosario,8,208,44
+Maíz,Chovet,San Lorenzo,Santa Fe,Planta Cañada de Gómez,2,51,5
+Trigo,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,5,127,44
+Soja,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,7,181,37
+Trigo,Firmat,General López,Santa Fe,Puerto de Rosario,4,102,18
+Soja,Pergamino,Caseros,Santa Fe,Planta Cañada de Gómez,11,260,7
+Cebada,Chovet,San Lorenzo,Santa Fe,Centro de recepción Murphy,2,46,6
+Sorgo,Venado Tuerto,General López,Santa Fe,Centro de recepción Rufino,1,19,0
+Cebada,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,3,76,5
+Maíz,Rosario,Rosario,Santa Fe,Centro de recepción Casilda,2,39,46
+Soja,Justiniano Posse,General San Martín,Córdoba,Puerto San Lorenzo,9,229,99
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,50,1288,108
+Sorgo,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,6,166,27
+Cebada,Santa Fe,La Capital,Santa Fe,Centro de recepción San Genaro,1,20,0
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,8,205,31
+Cebada,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,2,49,46
+Soja,Casilda,Caseros,Santa Fe,Puerto Malabrigo,5,116,48
+Sorgo,Rosario,Rosario,Santa Fe,Puerto Malabrigo,1,20,0
+Soja,San Genaro,Iriondo,Santa Fe,Centro de recepción Murphy,2,59,11
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,14,346,81
+Cebada,Venado Tuerto,General López,Santa Fe,Puerto San Martín,6,148,45
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,25,572,39
+Soja,Casilda,Caseros,Santa Fe,Planta Cañada de Gómez,7,172,3
+Sorgo,Tostado,General López,Santa Fe,Planta Pergamino,2,47,1
+Cebada,Venado Tuerto,General López,Santa Fe,Centro de recepción Murphy,1,29,4
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Casilda,5,126,32
+Soja,Salto Grande,Iriondo,Santa Fe,Puerto San Lorenzo,13,315,54
+Soja,Pueblo San José,Iriondo,Santa Fe,Puerto San Lorenzo,4,92,74
+Maíz,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,5,137,28
+Cebada,Santa Fe,La Capital,Santa Fe,Centro de recepción Coronda,2,40,0
+Girasol,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Armstrong,2,38,48
+Soja,Firmat,General López,Santa Fe,Puerto San Martín,2,52,27
+Girasol,Alcorta,Coronda,Santa Fe,Puerto San Martín,1,26,0
+Soja,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,5,124,2
+Sorgo,Firmat,General López,Santa Fe,Centro de recepción Murphy,1,20,4
+Soja,Casilda,Caseros,Santa Fe,Puerto San Martín,15,380,35
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,11,286,43
+Trigo,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,5,119,43
+Soja,Teodelina,General López,Santa Fe,Centro de recepción Tostado,1,29,0
+Cebada,Coronda,Coronda,Santa Fe,Puerto San Martín,2,53,1
+Girasol,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,1,20,0
+Soja,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Murphy,4,111,11
+Soja,Santa Fe,La Capital,Santa Fe,Centro de recepción Coronda,1,29,4
+Sorgo,Coronda,Coronda,Santa Fe,Puerto de Rosario,3,78,54
+Maíz,Casilda,Caseros,Santa Fe,Puerto de Rosario,9,226,34
+Maíz,Santa Fe,La Capital,Santa Fe,Puerto San Lorenzo,6,163,85
+Maíz,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,5,125,16
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Casilda,5,126,41
+Cebada,Alcorta,Coronda,Santa Fe,Puerto de Rosario,2,47,9
+Trigo,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,6,152,106
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,3,65,36
+Trigo,Rufino,Castellanos,Santa Fe,Puerto de Rosario,7,173,54
+Trigo,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,3,67,9
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción Elortondo,5,101,69
+Maíz,Gálvez,San Jerónimo,Santa Fe,Puerto San Lorenzo,4,93,25
+Trigo,Armstrong,Melero,Santa Fe,Puerto San Lorenzo,5,116,100
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,45,1148,47
+Maíz,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,6,159,1
+Maíz,Firmat,General López,Santa Fe,Puerto de Rosario,2,49,46
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Murphy,2,54,6
+Trigo,Armstrong,Melero,Santa Fe,Puerto de Rosario,7,195,41
+Soja,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,40,976,111
+Girasol,San Genaro,Iriondo,Santa Fe,Centro de recepción Murphy,1,22,2
+Cebada,Armstrong,Melero,Santa Fe,Centro de recepción Casilda,3,81,22
+Maíz,Santa Fe,La Capital,Santa Fe,Centro de recepción Elortondo,2,62,63
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,11,248,53
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Tostado,9,232,48
+Maíz,Elortondo,Iriondo,Santa Fe,Puerto San Martín,2,52,27
+Trigo,Salto Grande,Iriondo,Santa Fe,Puerto Malabrigo,1,32,0
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Murphy,10,245,5
+Trigo,Chovet,San Lorenzo,Santa Fe,Puerto de Rosario,2,52,2
+Sorgo,Wheelwright,Caseros,Santa Fe,Planta Pergamino,1,32,0
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Armstrong,3,69,2
+Maíz,Coronda,Coronda,Santa Fe,Centro de recepción Elortondo,1,19,16
+Trigo,Chovet,San Lorenzo,Santa Fe,Planta Cañada de Gómez,4,83,5
+Soja,Firmat,General López,Santa Fe,Puerto San Lorenzo,7,173,129
+Soja,Santa Fe,La Capital,Santa Fe,Puerto San Martín,2,57,27
+Cebada,Murphy,Castellanos,Santa Fe,Centro de recepción San Genaro,1,20,0
+Cebada,San Genaro,Iriondo,Santa Fe,Centro de recepción Tostado,1,29,0
+Trigo,Coronda,Coronda,Santa Fe,Puerto San Lorenzo,4,106,117
+Cebada,Firmat,General López,Santa Fe,Puerto San Martín,2,53,27
+Soja,Hughes,General López,Santa Fe,Planta Cañada de Gómez,1,28,0
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Casilda,9,239,49
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Armstrong,6,151,32
+Trigo,Coronda,Coronda,Santa Fe,Puerto de Rosario,3,69,36
+Trigo,Salto Grande,Iriondo,Santa Fe,Planta Cañada de Gómez,2,46,9
+Soja,Armstrong,Melero,Santa Fe,Planta Venado Tuerto,5,108,7
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Rufino,5,131,10
+Soja,Santa Fe,La Capital,Santa Fe,Puerto San Lorenzo,5,127,64
+Trigo,Murphy,Castellanos,Santa Fe,Planta Cañada de Gómez,6,137,4
+Trigo,General Roca,General Alvear,Buenos Aires,Planta Pergamino,3,71,1
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Elortondo,3,67,83
+Cebada,Santa Fe,La Capital,Santa Fe,Puerto San Lorenzo,2,49,55
+Maíz,Pergamino,Caseros,Santa Fe,Planta Cañada de Gómez,15,363,4
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción San Genaro,2,49,44
+Maíz,Armstrong,Melero,Santa Fe,Centro de recepción Murphy,2,39,5
+Girasol,Venado Tuerto,General López,Santa Fe,Centro de recepción Rufino,3,68,1
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Tostado,3,67,48
+Trigo,Gálvez,San Jerónimo,Santa Fe,Puerto San Martín,4,113,37
+Cebada,Rosario,Rosario,Santa Fe,Puerto San Martín,1,24,0
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción Casilda,4,107,25
+Girasol,San Genaro,Iriondo,Santa Fe,Centro de recepción Armstrong,1,26,2
+Maíz,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,1,20,0
+Maíz,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,15,356,51
+Soja,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,12,314,33
+Soja,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,16,415,51
+Maíz,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,1,28,0
+Soja,Rufino,Castellanos,Santa Fe,Puerto San Martín,22,546,50
+Cebada,Chovet,San Lorenzo,Santa Fe,Puerto San Martín,3,77,20
+Maíz,Pueblo San José,Iriondo,Santa Fe,Centro de recepción San Genaro,1,20,0
+Soja,Hughes,General López,Santa Fe,Centro de recepción Tostado,4,109,82
+Cebada,Armstrong,Melero,Santa Fe,Puerto San Lorenzo,4,107,64
+Trigo,Arribeños,General San Martín,Córdoba,Puerto San Martín,4,90,41
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,3,84,52
+Maíz,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,11,280,99
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Puerto de Rosario,4,104,26
+Sorgo,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,2,51,10
+Soja,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,7,173,7
+Trigo,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,2,44,96
+Maíz,Arribeños,General San Martín,Córdoba,Puerto de Rosario,6,163,51
+Cebada,Rosario,Rosario,Santa Fe,Centro de recepción Armstrong,2,47,7
+Soja,Elortondo,Iriondo,Santa Fe,Puerto San Martín,8,189,37
+Maíz,Rosario,Rosario,Santa Fe,Centro de recepción San Genaro,2,42,43
+Soja,Coronda,Coronda,Santa Fe,Puerto San Martín,5,141,29
+Girasol,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,3,80,39
+Soja,Hughes,General López,Santa Fe,Planta Pergamino,6,171,2
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Rufino,3,79,3
+Soja,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,37,932,146
+Maíz,San Genaro,Iriondo,Santa Fe,Puerto San Martín,4,96,35
+Cebada,Rufino,Castellanos,Santa Fe,Puerto de Rosario,6,145,38
+Sorgo,Casilda,Caseros,Santa Fe,Puerto de Rosario,4,95,60
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción San Genaro,9,203,48
+Soja,Armstrong,Melero,Santa Fe,Puerto San Lorenzo,22,551,91
+Girasol,San Genaro,Iriondo,Santa Fe,Planta Venado Tuerto,1,32,0
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Rufino,5,125,26
+Sorgo,Elortondo,Iriondo,Santa Fe,Puerto San Martín,3,74,33
+Maíz,Salto Grande,Iriondo,Santa Fe,Puerto San Martín,5,124,34
+Maíz,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,4,95,51
+Maíz,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,8,211,88
+Trigo,Rufino,Castellanos,Santa Fe,Puerto San Martín,10,240,46
+Sorgo,Murphy,Castellanos,Santa Fe,Puerto de Rosario,7,175,59
+Maíz,Casilda,Caseros,Santa Fe,Planta Cañada de Gómez,5,112,4
+Girasol,Gálvez,San Jerónimo,Santa Fe,Puerto San Martín,1,21,2
+Maíz,Armstrong,Melero,Santa Fe,Puerto Malabrigo,1,31,2
+Trigo,Pergamino,Caseros,Santa Fe,Planta Cañada de Gómez,13,327,7
+Maíz,Casilda,Caseros,Santa Fe,Centro de recepción Rufino,1,28,2
+Maíz,Casilda,Caseros,Santa Fe,Centro de recepción Coronda,2,43,6
+Girasol,San Genaro,Iriondo,Santa Fe,Puerto San Martín,2,57,28
+Soja,Murphy,Castellanos,Santa Fe,Planta Venado Tuerto,7,170,6
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,10,229,8
+Girasol,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,5,124,34
+Cebada,Firmat,General López,Santa Fe,Puerto de Rosario,4,94,45
+Soja,Chovet,San Lorenzo,Santa Fe,Puerto Malabrigo,2,56,48
+Sorgo,General Roca,General Alvear,Buenos Aires,Planta Pergamino,1,29,0
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción San Genaro,1,21,0
+Soja,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,6,144,57
+Sorgo,San Genaro,Iriondo,Santa Fe,Centro de recepción Murphy,2,47,2
+Cebada,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,4,98,73
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,2,54,7
+Soja,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,7,196,57
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,17,412,2
+Cebada,Murphy,Castellanos,Santa Fe,Planta Venado Tuerto,2,44,0
+Girasol,Murphy,Castellanos,Santa Fe,Planta Cañada de Gómez,3,77,9
+Maíz,Santa Fe,La Capital,Santa Fe,Puerto San Martín,2,59,21
+Trigo,Chovet,San Lorenzo,Santa Fe,Centro de recepción Casilda,1,27,6
+Soja,Elortondo,Iriondo,Santa Fe,Centro de recepción San Genaro,2,47,2
+Soja,Gálvez,San Jerónimo,Santa Fe,Puerto San Martín,5,118,44
+Girasol,Venado Tuerto,General López,Santa Fe,Centro de recepción Murphy,2,58,1
+Soja,San Genaro,Iriondo,Santa Fe,Puerto San Martín,10,268,40
+Trigo,Coronda,Coronda,Santa Fe,Puerto Malabrigo,1,25,0
+Girasol,Alcorta,Coronda,Santa Fe,Puerto San Lorenzo,1,22,2
+Trigo,Elortondo,Iriondo,Santa Fe,Puerto San Martín,4,90,42
+Girasol,Salto Grande,Iriondo,Santa Fe,Centro de recepción Murphy,4,101,18
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Casilda,4,106,54
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Coronda,2,46,29
+Trigo,Pueblo San José,Iriondo,Santa Fe,Planta Cañada de Gómez,3,76,6
+Girasol,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,1,21,6
+Trigo,Rufino,Castellanos,Santa Fe,Centro de recepción Murphy,2,57,9
+Girasol,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,1,28,8
+Sorgo,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,4,107,37
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Elortondo,7,169,59
+Cebada,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,3,76,57
+Soja,Venado Tuerto,General López,Santa Fe,Puerto San Martín,29,728,46
+Trigo,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,15,376,39
+Trigo,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,1,31,0
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Murphy,6,153,7
+Soja,Arribeños,General San Martín,Córdoba,Puerto San Lorenzo,12,297,107
+Soja,Armstrong,Melero,Santa Fe,Puerto San Martín,11,283,49
+Soja,Firmat,General López,Santa Fe,Puerto de Rosario,4,99,48
+Cebada,Arribeños,General San Martín,Córdoba,Puerto San Lorenzo,1,23,6
+Soja,Alcorta,Coronda,Santa Fe,Puerto San Martín,1,29,6
+Sorgo,Casilda,Caseros,Santa Fe,Puerto Malabrigo,2,37,2
+Trigo,Justiniano Posse,General San Martín,Córdoba,Planta Pergamino,3,80,0
+Maíz,Chovet,San Lorenzo,Santa Fe,Centro de recepción Murphy,2,54,6
+Trigo,Tostado,General López,Santa Fe,Planta Pergamino,3,69,1
+Girasol,Arribeños,General San Martín,Córdoba,Planta Venado Tuerto,1,20,0
+Girasol,Salto Grande,Iriondo,Santa Fe,Centro de recepción Casilda,1,21,6
+Soja,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Elortondo,3,72,14
+Trigo,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,6,149,44
+Maíz,Rosario,Rosario,Santa Fe,Planta Pergamino,3,80,1
+Trigo,Coronda,Coronda,Santa Fe,Centro de recepción Rufino,1,20,0
+Cebada,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,1,22,0
+Trigo,Salto Grande,Iriondo,Santa Fe,Centro de recepción Coronda,2,55,34
+Trigo,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,7,171,123
+Trigo,Casilda,Caseros,Santa Fe,Planta Cañada de Gómez,5,112,2
+Trigo,Wheelwright,Caseros,Santa Fe,Planta Pergamino,1,21,4
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Casilda,7,179,59
+Girasol,Armstrong,Melero,Santa Fe,Centro de recepción San Genaro,2,45,58
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,1,27,8
+Cebada,Casilda,Caseros,Santa Fe,Puerto San Martín,3,82,33
+Maíz,Coronda,Coronda,Santa Fe,Puerto de Rosario,6,136,49
+Trigo,Santa Fe,La Capital,Santa Fe,Puerto Malabrigo,1,27,6
+Sorgo,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,5,134,5
+Cebada,Rosario,Rosario,Santa Fe,Centro de recepción Coronda,1,26,0
+Girasol,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Armstrong,1,27,0
+Soja,Alcorta,Coronda,Santa Fe,Puerto San Lorenzo,5,129,126
+Soja,Gálvez,San Jerónimo,Santa Fe,Puerto de Rosario,5,114,28
+Maíz,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,4,108,11
+Maíz,Casilda,Caseros,Santa Fe,Puerto San Martín,2,55,33
+Cebada,Santa Fe,La Capital,Santa Fe,Planta Cañada de Gómez,3,78,2
+Cebada,Tostado,General López,Santa Fe,Puerto de Rosario,4,102,56
+Trigo,Alcorta,Coronda,Santa Fe,Planta Cañada de Gómez,5,116,8
+Cebada,Teodelina,General López,Santa Fe,Planta Pergamino,2,48,1
+Cebada,San Genaro,Iriondo,Santa Fe,Centro de recepción Murphy,1,29,14
+Sorgo,Coronda,Coronda,Santa Fe,Puerto San Lorenzo,2,58,99
+Cebada,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,3,71,47
+Maíz,Rosario,Rosario,Santa Fe,Planta Venado Tuerto,3,65,12
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción Coronda,1,18,4
+Sorgo,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,1,24,10
+Maíz,Coronda,Coronda,Santa Fe,Planta Cañada de Gómez,4,101,4
+Sorgo,Murphy,Castellanos,Santa Fe,Centro de recepción Elortondo,1,24,10
+Trigo,Santa Fe,La Capital,Santa Fe,Puerto San Martín,3,75,41
+Soja,Justiniano Posse,General San Martín,Córdoba,Puerto Malabrigo,3,76,31
+Trigo,Armstrong,Melero,Santa Fe,Planta Cañada de Gómez,6,142,6
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Casilda,6,161,47
+Trigo,Pergamino,Caseros,Santa Fe,Puerto San Martín,4,93,44
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,1,20,0
+Maíz,San Genaro,Iriondo,Santa Fe,Centro de recepción Murphy,2,50,5
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción Rufino,2,51,13
+Trigo,Pueblo San José,Iriondo,Santa Fe,Puerto San Lorenzo,2,53,37
+Trigo,Alcorta,Coronda,Santa Fe,Puerto San Lorenzo,1,19,10
+Soja,Rosario,Rosario,Santa Fe,Planta Cañada de Gómez,2,51,4
+Trigo,Salto Grande,Iriondo,Santa Fe,Planta Venado Tuerto,1,21,0
+Trigo,Rosario,Rosario,Santa Fe,Centro de recepción Armstrong,2,46,29
+Maíz,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,15,356,4
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Murphy,8,197,11
+Soja,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,62,1498,160
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción Casilda,4,97,44
+Maíz,Justiniano Posse,General San Martín,Córdoba,Puerto San Lorenzo,1,28,14
+Soja,Salto Grande,Iriondo,Santa Fe,Puerto San Martín,4,94,45
+Girasol,Pueblo San José,Iriondo,Santa Fe,Puerto de Rosario,7,171,71
+Sorgo,Alcorta,Coronda,Santa Fe,Puerto Malabrigo,1,30,16
+Girasol,Casilda,Caseros,Santa Fe,Planta Cañada de Gómez,5,129,5
+Girasol,Salto Grande,Iriondo,Santa Fe,Puerto San Martín,2,43,35
+Maíz,Rufino,Castellanos,Santa Fe,Puerto de Rosario,10,254,61
+Sorgo,Chovet,San Lorenzo,Santa Fe,Planta Venado Tuerto,1,21,0
+Soja,Coronda,Coronda,Santa Fe,Centro de recepción San Genaro,1,26,0
+Sorgo,Alcorta,Coronda,Santa Fe,Puerto de Rosario,1,30,4
+Trigo,Rosario,Rosario,Santa Fe,Puerto Malabrigo,4,97,39
+Sorgo,Armstrong,Melero,Santa Fe,Planta Cañada de Gómez,1,21,4
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Rufino,3,77,11
+Maíz,Arribeños,General San Martín,Córdoba,Puerto San Martín,2,59,26
+Maíz,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,4,110,1
+Soja,Alcorta,Coronda,Santa Fe,Puerto Malabrigo,2,50,19
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción Elortondo,1,20,8
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Tostado,1,29,0
+Soja,Chovet,San Lorenzo,Santa Fe,Puerto San Martín,1,29,18
+Girasol,Tostado,General López,Santa Fe,Centro de recepción San Genaro,1,20,8
+Maíz,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,4,110,7
+Cebada,Venado Tuerto,General López,Santa Fe,Centro de recepción Casilda,2,49,35
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Armstrong,2,49,14
+Cebada,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,4,117,54
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Coronda,7,159,29
+Girasol,Firmat,General López,Santa Fe,Puerto de Rosario,3,79,24
+Girasol,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,3,61,7
+Maíz,Wheelwright,Caseros,Santa Fe,Puerto San Martín,6,140,49
+Soja,Pergamino,Caseros,Santa Fe,Puerto de Rosario,50,1245,69
+Soja,Armstrong,Melero,Santa Fe,Planta Cañada de Gómez,6,138,5
+Girasol,Pueblo San José,Iriondo,Santa Fe,Planta Venado Tuerto,1,23,2
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,2,45,9
+Sorgo,Pergamino,Caseros,Santa Fe,Centro de recepción San Genaro,3,77,55
+Maíz,Rufino,Castellanos,Santa Fe,Puerto San Martín,10,262,48
+Maíz,Alcorta,Coronda,Santa Fe,Puerto de Rosario,1,21,4
+Soja,Armstrong,Melero,Santa Fe,Puerto Malabrigo,4,100,56
+Cebada,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Coronda,1,31,4
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Armstrong,6,143,46
+Girasol,Santa Fe,La Capital,Santa Fe,Puerto San Martín,1,30,28
+Soja,Salto Grande,Iriondo,Santa Fe,Puerto Malabrigo,4,97,46
+Trigo,San Genaro,Iriondo,Santa Fe,Planta Cañada de Gómez,7,189,10
+Soja,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,6,162,128
+Cebada,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Murphy,1,32,0
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Rufino,1,30,0
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción San Genaro,1,30,20
+Maíz,Gálvez,San Jerónimo,Santa Fe,Puerto de Rosario,3,82,8
+Cebada,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,4,86,39
+Sorgo,San Genaro,Iriondo,Santa Fe,Centro de recepción Coronda,2,45,23
+Soja,Firmat,General López,Santa Fe,Centro de recepción Elortondo,3,67,79
+Maíz,Elortondo,Iriondo,Santa Fe,Centro de recepción Tostado,2,50,27
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Armstrong,2,47,59
+Soja,Rufino,Castellanos,Santa Fe,Puerto Malabrigo,10,248,33
+Trigo,Alcorta,Coronda,Santa Fe,Centro de recepción Casilda,1,31,24
+Trigo,Justiniano Posse,General San Martín,Córdoba,Centro de recepción San Genaro,1,23,18
+Trigo,Casilda,Caseros,Santa Fe,Puerto San Martín,3,76,46
+Soja,Arribeños,General San Martín,Córdoba,Puerto de Rosario,5,128,63
+Sorgo,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,3,76,5
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción Rufino,3,73,3
+Trigo,Chovet,San Lorenzo,Santa Fe,Centro de recepción Coronda,1,28,12
+Soja,Tostado,General López,Santa Fe,Puerto San Martín,10,252,52
+Sorgo,Hughes,General López,Santa Fe,Planta Pergamino,1,27,0
+Maíz,Armstrong,Melero,Santa Fe,Puerto San Martín,3,67,40
+Maíz,Coronda,Coronda,Santa Fe,Centro de recepción Murphy,4,98,10
+Maíz,Venado Tuerto,General López,Santa Fe,Puerto San Martín,4,97,49
+Maíz,Murphy,Castellanos,Santa Fe,Planta Venado Tuerto,2,47,0
+Trigo,Santa Fe,La Capital,Santa Fe,Centro de recepción Coronda,1,27,6
+Trigo,Tostado,General López,Santa Fe,Centro de recepción San Genaro,1,26,26
+Soja,Alcorta,Coronda,Santa Fe,Centro de recepción Armstrong,3,76,38
+Trigo,Santa Fe,La Capital,Santa Fe,Puerto San Lorenzo,2,58,115
+Maíz,Murphy,Castellanos,Santa Fe,Puerto San Martín,4,101,49
+Soja,Rufino,Castellanos,Santa Fe,Puerto de Rosario,20,513,64
+Sorgo,Armstrong,Melero,Santa Fe,Centro de recepción Murphy,1,22,0
+Girasol,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,5,121,41
+Girasol,Hughes,General López,Santa Fe,Puerto de Rosario,2,44,49
+Trigo,General Roca,General Alvear,Buenos Aires,Planta Cañada de Gómez,4,90,4
+Soja,Elortondo,Iriondo,Santa Fe,Puerto Malabrigo,3,70,69
+Soja,San Genaro,Iriondo,Santa Fe,Planta Cañada de Gómez,1,31,2
+Maíz,Elortondo,Iriondo,Santa Fe,Centro de recepción Murphy,1,30,0
+Soja,Tostado,General López,Santa Fe,Centro de recepción Coronda,1,22,4
+Girasol,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,7,162,58
+Sorgo,Rufino,Castellanos,Santa Fe,Centro de recepción Armstrong,1,20,12
+Girasol,Rufino,Castellanos,Santa Fe,Puerto San Martín,6,146,49
+Soja,Pueblo San José,Iriondo,Santa Fe,Planta Cañada de Gómez,1,22,6
+Sorgo,Pergamino,Caseros,Santa Fe,Planta Cañada de Gómez,1,32,4
+Soja,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Casilda,1,29,34
+Trigo,Venado Tuerto,General López,Santa Fe,Centro de recepción Coronda,3,84,41
+Maíz,Firmat,General López,Santa Fe,Puerto San Martín,1,26,34
+Maíz,Pergamino,Caseros,Santa Fe,Puerto de Rosario,12,316,60
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción San Genaro,2,53,80
+Trigo,Arribeños,General San Martín,Córdoba,Puerto de Rosario,5,124,39
+Soja,Rosario,Rosario,Santa Fe,Planta Venado Tuerto,6,129,2
+Sorgo,Firmat,General López,Santa Fe,Centro de recepción Tostado,1,32,0
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Armstrong,1,27,14
+Soja,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,2,50,1
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,1,25,0
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Casilda,4,88,66
+Trigo,Tostado,General López,Santa Fe,Puerto de Rosario,8,194,66
+Soja,Tostado,General López,Santa Fe,Planta Pergamino,5,118,1
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Coronda,4,111,57
+Girasol,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,3,64,71
+Soja,Alcorta,Coronda,Santa Fe,Puerto de Rosario,4,91,47
+Maíz,Salto Grande,Iriondo,Santa Fe,Centro de recepción Murphy,1,32,2
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción San Genaro,3,74,51
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Puerto San Lorenzo,1,26,26
+Trigo,San Genaro,Iriondo,Santa Fe,Puerto San Martín,2,57,48
+Sorgo,Chovet,San Lorenzo,Santa Fe,Planta Cañada de Gómez,2,50,3
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,3,86,3
+Maíz,General Roca,General Alvear,Buenos Aires,Centro de recepción Tostado,1,31,6
+Soja,Elortondo,Iriondo,Santa Fe,Centro de recepción Murphy,1,21,4
+Trigo,Elortondo,Iriondo,Santa Fe,Centro de recepción Coronda,2,51,36
+Maíz,Santa Fe,La Capital,Santa Fe,Centro de recepción Armstrong,2,57,56
+Sorgo,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,3,73,33
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción Elortondo,2,42,67
+Girasol,Rufino,Castellanos,Santa Fe,Centro de recepción Murphy,2,48,8
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción San Genaro,2,47,62
+Girasol,Arribeños,General San Martín,Córdoba,Puerto Malabrigo,1,24,8
+Trigo,Gálvez,San Jerónimo,Santa Fe,Planta Cañada de Gómez,4,109,14
+Maíz,Hughes,General López,Santa Fe,Puerto San Martín,4,108,52
+Maíz,Armstrong,Melero,Santa Fe,Planta Venado Tuerto,5,119,7
+Cebada,Tostado,General López,Santa Fe,Centro de recepción Murphy,2,55,3
+Sorgo,Firmat,General López,Santa Fe,Puerto San Lorenzo,1,28,32
+Maíz,Murphy,Castellanos,Santa Fe,Centro de recepción Elortondo,2,50,60
+Maíz,Coronda,Coronda,Santa Fe,Centro de recepción Armstrong,2,56,52
+Soja,Pueblo San José,Iriondo,Santa Fe,Puerto de Rosario,4,98,60
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Venado Tuerto,8,196,6
+Soja,Alcorta,Coronda,Santa Fe,Centro de recepción Murphy,2,51,15
+Sorgo,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,4,104,59
+Sorgo,Firmat,General López,Santa Fe,Puerto de Rosario,2,63,29
+Maíz,Arribeños,General San Martín,Córdoba,Puerto Malabrigo,1,24,12
+Cebada,Chovet,San Lorenzo,Santa Fe,Planta Cañada de Gómez,1,29,12
+Trigo,Venado Tuerto,General López,Santa Fe,Centro de recepción Rufino,4,115,5
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Casilda,4,88,60
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Coronda,3,88,27
+Cebada,Alcorta,Coronda,Santa Fe,Planta Cañada de Gómez,1,28,10
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Venado Tuerto,7,173,10
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Murphy,5,135,9
+Maíz,San Genaro,Iriondo,Santa Fe,Planta Cañada de Gómez,4,114,9
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,1,22,0
+Trigo,San Genaro,Iriondo,Santa Fe,Planta Venado Tuerto,1,24,0
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Tostado,3,76,53
+Sorgo,Rosario,Rosario,Santa Fe,Puerto San Martín,1,20,52
+Sorgo,Coronda,Coronda,Santa Fe,Puerto Malabrigo,1,31,12
+Maíz,Armstrong,Melero,Santa Fe,Planta Cañada de Gómez,2,63,10
+Maíz,Tostado,General López,Santa Fe,Planta Pergamino,1,19,2
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Casilda,3,67,41
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción Coronda,2,55,32
+Girasol,Santa Fe,La Capital,Santa Fe,Centro de recepción San Genaro,1,20,36
+Trigo,Rufino,Castellanos,Santa Fe,Centro de recepción Elortondo,1,23,12
+Soja,Pergamino,Caseros,Santa Fe,Puerto San Martín,53,1295,54
+Girasol,Rufino,Castellanos,Santa Fe,Puerto de Rosario,5,109,72
+Trigo,Venado Tuerto,General López,Santa Fe,Puerto San Martín,6,142,53
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Puerto San Martín,2,56,53
+Maíz,Rosario,Rosario,Santa Fe,Puerto Malabrigo,1,29,8
+Trigo,Hughes,General López,Santa Fe,Planta Cañada de Gómez,3,73,11
+Trigo,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,3,89,81
+Soja,Hughes,General López,Santa Fe,Puerto San Lorenzo,12,303,144
+Girasol,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,2,50,12
+Cebada,Armstrong,Melero,Santa Fe,Centro de recepción Coronda,1,21,2
+Sorgo,Santa Fe,La Capital,Santa Fe,Centro de recepción Tostado,2,56,79
+Girasol,Tostado,General López,Santa Fe,Puerto San Lorenzo,3,72,111
+Trigo,Pergamino,Caseros,Santa Fe,Puerto de Rosario,5,129,44
+Trigo,Santa Fe,La Capital,Santa Fe,Centro de recepción Murphy,2,61,7
+Soja,Tostado,General López,Santa Fe,Centro de recepción San Genaro,4,98,85
+Maíz,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,5,127,68
+Soja,General Roca,General Alvear,Buenos Aires,Puerto Malabrigo,2,51,17
+Trigo,Alcorta,Coronda,Santa Fe,Puerto San Martín,2,51,53
+Girasol,Santa Fe,La Capital,Santa Fe,Planta Cañada de Gómez,3,72,10
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Venado Tuerto,4,103,8
+Soja,Tostado,General López,Santa Fe,Centro de recepción Murphy,2,57,6
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,4,89,57
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Casilda,8,202,79
+Soja,Justiniano Posse,General San Martín,Córdoba,Planta Venado Tuerto,2,50,1
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Murphy,2,59,10
+Maíz,Casilda,Caseros,Santa Fe,Centro de recepción San Genaro,3,64,66
+Trigo,Santa Fe,La Capital,Santa Fe,Centro de recepción Tostado,2,44,28
+Maíz,Casilda,Caseros,Santa Fe,Centro de recepción Elortondo,1,31,22
+Trigo,Gálvez,San Jerónimo,Santa Fe,Puerto San Lorenzo,5,122,99
+Sorgo,Gálvez,San Jerónimo,Santa Fe,Puerto San Martín,1,26,54
+Maíz,Murphy,Castellanos,Santa Fe,Planta Cañada de Gómez,3,87,11
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Murphy,13,303,7
+Soja,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Coronda,3,77,40
+Maíz,Casilda,Caseros,Santa Fe,Puerto Malabrigo,3,68,47
+Soja,Alcorta,Coronda,Santa Fe,Planta Cañada de Gómez,2,58,8
+Maíz,Elortondo,Iriondo,Santa Fe,Planta Venado Tuerto,3,84,13
+Soja,Arribeños,General San Martín,Córdoba,Planta Venado Tuerto,2,51,3
+Soja,Coronda,Coronda,Santa Fe,Centro de recepción Murphy,3,75,4
+Girasol,Rufino,Castellanos,Santa Fe,Centro de recepción San Genaro,1,23,36
+Soja,Justiniano Posse,General San Martín,Córdoba,Puerto San Martín,3,88,53
+Soja,Hughes,General López,Santa Fe,Puerto de Rosario,9,222,70
+Maíz,Rufino,Castellanos,Santa Fe,Puerto Malabrigo,1,22,2
+Soja,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,7,192,5
+Soja,Justiniano Posse,General San Martín,Córdoba,Planta Pergamino,3,67,1
+Maíz,Armstrong,Melero,Santa Fe,Puerto San Lorenzo,9,232,156
+Maíz,Coronda,Coronda,Santa Fe,Planta Pergamino,1,25,0
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Murphy,2,52,1
+Trigo,San Genaro,Iriondo,Santa Fe,Centro de recepción Elortondo,1,23,20
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Armstrong,2,50,37
+Soja,Coronda,Coronda,Santa Fe,Puerto San Lorenzo,11,257,123
+Sorgo,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,2,46,88
+Trigo,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,7,163,1
+Maíz,Salto Grande,Iriondo,Santa Fe,Planta Venado Tuerto,2,44,18
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción San Genaro,2,45,75
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,2,40,103
+Girasol,Elortondo,Iriondo,Santa Fe,Puerto de Rosario,2,45,58
+Trigo,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,7,174,6
+Soja,Salto Grande,Iriondo,Santa Fe,Planta Venado Tuerto,2,53,5
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Rufino,4,110,14
+Trigo,Firmat,General López,Santa Fe,Centro de recepción Casilda,2,57,57
+Maíz,Arribeños,General San Martín,Córdoba,Puerto San Lorenzo,2,47,57
+Sorgo,San Genaro,Iriondo,Santa Fe,Puerto San Martín,2,48,53
+Trigo,Arribeños,General San Martín,Córdoba,Puerto Malabrigo,1,20,8
+Girasol,Firmat,General López,Santa Fe,Planta Cañada de Gómez,1,19,6
+Trigo,Pergamino,Caseros,Santa Fe,Centro de recepción Murphy,2,59,3
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Tostado,4,102,63
+Cebada,Casilda,Caseros,Santa Fe,Planta Cañada de Gómez,3,79,4
+Trigo,Armstrong,Melero,Santa Fe,Planta Pergamino,2,42,2
+Soja,Pergamino,Caseros,Santa Fe,Planta Venado Tuerto,15,361,9
+Soja,San Genaro,Iriondo,Santa Fe,Centro de recepción Elortondo,5,136,96
+Cebada,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Armstrong,1,32,20
+Soja,San Genaro,Iriondo,Santa Fe,Planta Pergamino,3,62,2
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Murphy,4,104,2
+Girasol,Salto Grande,Iriondo,Santa Fe,Centro de recepción San Genaro,1,23,42
+Sorgo,Venado Tuerto,General López,Santa Fe,Puerto San Lorenzo,1,21,54
+Soja,Armstrong,Melero,Santa Fe,Planta Pergamino,3,72,1
+Soja,Tostado,General López,Santa Fe,Puerto Malabrigo,5,113,56
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,3,75,0
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Coronda,1,20,6
+Cebada,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,1,19,0
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción San Genaro,2,54,30
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Elortondo,2,42,53
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Armstrong,8,196,58
+Sorgo,Pergamino,Caseros,Santa Fe,Puerto de Rosario,6,145,57
+Maíz,Alcorta,Coronda,Santa Fe,Centro de recepción Casilda,1,22,34
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Lorenzo,3,80,124
+Sorgo,Rufino,Castellanos,Santa Fe,Puerto San Martín,1,22,52
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Puerto Malabrigo,1,28,18
+Maíz,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,5,118,4
+Soja,Elortondo,Iriondo,Santa Fe,Centro de recepción Rufino,2,55,23
+Soja,Armstrong,Melero,Santa Fe,Centro de recepción Coronda,2,43,35
+Maíz,Wheelwright,Caseros,Santa Fe,Puerto San Lorenzo,2,58,82
+Sorgo,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,6,129,65
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,1,25,20
+Cebada,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,1,20,14
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Tostado,2,45,50
+Soja,San Genaro,Iriondo,Santa Fe,Planta Venado Tuerto,2,44,18
+Trigo,Venado Tuerto,General López,Santa Fe,Centro de recepción Elortondo,2,57,70
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Armstrong,1,24,12
+Soja,Justiniano Posse,General San Martín,Córdoba,Puerto de Rosario,8,179,83
+Soja,Arribeños,General San Martín,Córdoba,Puerto Malabrigo,2,54,24
+Maíz,Hughes,General López,Santa Fe,Planta Pergamino,1,27,0
+Soja,Alcorta,Coronda,Santa Fe,Centro de recepción Rufino,3,71,21
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción Coronda,2,58,43
+Maíz,Hughes,General López,Santa Fe,Planta Cañada de Gómez,5,140,8
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción Casilda,2,49,53
+Maíz,Pueblo San José,Iriondo,Santa Fe,Puerto de Rosario,2,57,56
+Trigo,Casilda,Caseros,Santa Fe,Centro de recepción Rufino,1,21,4
+Sorgo,Rosario,Rosario,Santa Fe,Centro de recepción Coronda,1,32,8
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción San Genaro,8,197,53
+Sorgo,Rufino,Castellanos,Santa Fe,Centro de recepción Elortondo,4,100,92
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Tostado,4,100,52
+Cebada,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,1,20,60
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Planta Cañada de Gómez,2,46,11
+Maíz,Teodelina,General López,Santa Fe,Planta Pergamino,1,22,0
+Girasol,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,3,81,11
+Trigo,Gálvez,San Jerónimo,Santa Fe,Puerto Malabrigo,1,21,20
+Soja,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,1,18,22
+Maíz,Wheelwright,Caseros,Santa Fe,Planta Pergamino,2,44,1
+Soja,San Genaro,Iriondo,Santa Fe,Centro de recepción Casilda,1,28,44
+Trigo,Firmat,General López,Santa Fe,Puerto San Lorenzo,1,21,64
+Sorgo,Tostado,General López,Santa Fe,Puerto San Martín,1,29,54
+Soja,General Roca,General Alvear,Buenos Aires,Planta Pergamino,2,42,3
+Maíz,Justiniano Posse,General San Martín,Córdoba,Planta Venado Tuerto,1,31,4
+Trigo,Murphy,Castellanos,Santa Fe,Centro de recepción Coronda,2,52,39
+Girasol,Tostado,General López,Santa Fe,Puerto de Rosario,5,117,62
+Girasol,Santa Fe,La Capital,Santa Fe,Centro de recepción Murphy,1,27,0
+Soja,Rosario,Rosario,Santa Fe,Centro de recepción Rufino,3,72,7
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Elortondo,5,116,87
+Girasol,Pergamino,Caseros,Santa Fe,Centro de recepción Tostado,2,50,39
+Sorgo,Venado Tuerto,General López,Santa Fe,Centro de recepción Armstrong,1,32,14
+Soja,Tostado,General López,Santa Fe,Puerto de Rosario,7,184,78
+Trigo,Tostado,General López,Santa Fe,Planta Cañada de Gómez,2,54,12
+Maíz,Justiniano Posse,General San Martín,Córdoba,Puerto San Martín,2,49,54
+Sorgo,Hughes,General López,Santa Fe,Puerto de Rosario,4,98,60
+Maíz,Chovet,San Lorenzo,Santa Fe,Puerto Malabrigo,2,52,47
+Trigo,Rufino,Castellanos,Santa Fe,Planta Pergamino,3,76,1
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Coronda,7,165,63
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción San Genaro,1,32,16
+Girasol,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,5,128,67
+Soja,Santa Fe,La Capital,Santa Fe,Planta Venado Tuerto,4,94,7
+Girasol,Tostado,General López,Santa Fe,Centro de recepción Murphy,1,28,0
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Casilda,3,81,72
+Cebada,Armstrong,Melero,Santa Fe,Puerto San Martín,3,77,54
+Soja,San Genaro,Iriondo,Santa Fe,Puerto Malabrigo,4,104,57
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Elortondo,6,150,83
+Sorgo,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Tostado,1,25,18
+Maíz,General Roca,General Alvear,Buenos Aires,Puerto San Lorenzo,2,49,133
+Sorgo,San Genaro,Iriondo,Santa Fe,Planta Cañada de Gómez,2,47,14
+Cebada,Elortondo,Iriondo,Santa Fe,Planta Venado Tuerto,1,23,8
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Puerto Malabrigo,1,27,32
+Trigo,Santa Fe,La Capital,Santa Fe,Planta Cañada de Gómez,3,69,8
+Soja,Arribeños,General San Martín,Córdoba,Puerto San Martín,3,75,54
+Maíz,Hughes,General López,Santa Fe,Centro de recepción San Genaro,2,41,15
+Trigo,Hughes,General López,Santa Fe,Puerto San Lorenzo,3,66,162
+Cebada,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,6,151,79
+Sorgo,Firmat,General López,Santa Fe,Planta Pergamino,1,23,0
+Soja,Pergamino,Caseros,Santa Fe,Centro de recepción Rufino,8,200,13
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Tostado,1,28,20
+Girasol,Hughes,General López,Santa Fe,Puerto San Lorenzo,1,21,68
+Soja,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,5,130,7
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción Coronda,4,110,59
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Elortondo,1,31,48
+Girasol,Alcorta,Coronda,Santa Fe,Centro de recepción Armstrong,1,27,2
+Girasol,Alcorta,Coronda,Santa Fe,Puerto de Rosario,2,52,65
+Girasol,Coronda,Coronda,Santa Fe,Puerto Malabrigo,1,24,34
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Pergamino,5,127,3
+Trigo,Tostado,General López,Santa Fe,Planta Venado Tuerto,2,50,15
+Girasol,Armstrong,Melero,Santa Fe,Centro de recepción Casilda,1,20,62
+Maíz,Rosario,Rosario,Santa Fe,Puerto San Lorenzo,3,82,120
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Rufino,4,115,13
+Cebada,Rosario,Rosario,Santa Fe,Puerto Malabrigo,2,51,63
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto de Rosario,6,137,81
+Sorgo,Rufino,Castellanos,Santa Fe,Planta Venado Tuerto,2,49,16
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Coronda,6,162,53
+Soja,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,3,75,54
+Sorgo,Hughes,General López,Santa Fe,Centro de recepción Murphy,1,28,0
+Soja,Coronda,Coronda,Santa Fe,Centro de recepción Armstrong,2,46,39
+Maíz,Coronda,Coronda,Santa Fe,Puerto San Lorenzo,4,108,141
+Sorgo,General Roca,General Alvear,Buenos Aires,Puerto de Rosario,1,19,44
+Maíz,Justiniano Posse,General San Martín,Córdoba,Planta Pergamino,1,22,0
+Trigo,Venado Tuerto,General López,Santa Fe,Centro de recepción San Genaro,2,44,68
+Soja,General Roca,General Alvear,Buenos Aires,Puerto San Martín,6,143,53
+Girasol,Pergamino,Caseros,Santa Fe,Puerto San Martín,7,160,54
+Trigo,Justiniano Posse,General San Martín,Córdoba,Puerto de Rosario,1,24,48
+Trigo,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,4,104,1
+Sorgo,Murphy,Castellanos,Santa Fe,Planta Pergamino,3,60,2
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción San Genaro,1,20,22
+Sorgo,Salto Grande,Iriondo,Santa Fe,Puerto de Rosario,2,54,48
+Girasol,Justiniano Posse,General San Martín,Córdoba,Planta Cañada de Gómez,1,19,4
+Trigo,Murphy,Castellanos,Santa Fe,Planta Pergamino,1,24,0
+Trigo,Gálvez,San Jerónimo,Santa Fe,Planta Venado Tuerto,2,50,14
+Cebada,General Roca,General Alvear,Buenos Aires,Centro de recepción Murphy,1,23,4
+Cebada,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,5,120,177
+Girasol,Coronda,Coronda,Santa Fe,Centro de recepción Rufino,1,26,16
+Soja,Elortondo,Iriondo,Santa Fe,Centro de recepción Casilda,2,41,73
+Sorgo,Pergamino,Caseros,Santa Fe,Centro de recepción Armstrong,1,20,0
+Soja,General Roca,General Alvear,Buenos Aires,Puerto de Rosario,5,118,75
+Maíz,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,5,133,69
+Soja,Elortondo,Iriondo,Santa Fe,Planta Cañada de Gómez,2,38,3
+Maíz,Elortondo,Iriondo,Santa Fe,Centro de recepción Coronda,3,86,59
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Elortondo,1,18,52
+Trigo,Elortondo,Iriondo,Santa Fe,Centro de recepción Tostado,2,59,72
+Sorgo,San Genaro,Iriondo,Santa Fe,Puerto San Lorenzo,2,46,119
+Trigo,San Genaro,Iriondo,Santa Fe,Centro de recepción Casilda,2,42,73
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción San Genaro,7,184,47
+Maíz,Arribeños,General San Martín,Córdoba,Planta Venado Tuerto,3,82,12
+Trigo,Rosario,Rosario,Santa Fe,Puerto San Lorenzo,2,48,132
+Soja,General Roca,General Alvear,Buenos Aires,Puerto San Lorenzo,4,106,155
+Trigo,Justiniano Posse,General San Martín,Córdoba,Puerto San Martín,1,26,54
+Maíz,Justiniano Posse,General San Martín,Córdoba,Puerto de Rosario,3,84,61
+Sorgo,Arribeños,General San Martín,Córdoba,Puerto de Rosario,3,76,69
+Soja,San Genaro,Iriondo,Santa Fe,Centro de recepción Armstrong,2,56,35
+Soja,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,7,154,64
+Trigo,Elortondo,Iriondo,Santa Fe,Planta Cañada de Gómez,1,24,0
+Cebada,Chovet,San Lorenzo,Santa Fe,Planta Pergamino,2,54,0
+Maíz,Santa Fe,La Capital,Santa Fe,Planta Venado Tuerto,4,112,6
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Coronda,1,20,40
+Soja,Hughes,General López,Santa Fe,Puerto San Martín,13,315,54
+Trigo,Tostado,General López,Santa Fe,Centro de recepción Elortondo,1,22,50
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Tostado,3,79,107
+Girasol,Pergamino,Caseros,Santa Fe,Puerto de Rosario,5,123,60
+Soja,Pergamino,Caseros,Santa Fe,Puerto Malabrigo,18,427,72
+Trigo,Coronda,Coronda,Santa Fe,Planta Cañada de Gómez,4,98,6
+Sorgo,Salto Grande,Iriondo,Santa Fe,Planta Pergamino,4,97,4
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Murphy,4,99,5
+Sorgo,Rufino,Castellanos,Santa Fe,Puerto de Rosario,5,131,75
+Maíz,Elortondo,Iriondo,Santa Fe,Puerto San Lorenzo,2,57,143
+Soja,Venado Tuerto,General López,Santa Fe,Planta Pergamino,12,312,5
+Sorgo,Wheelwright,Caseros,Santa Fe,Centro de recepción Murphy,1,27,8
+Maíz,Firmat,General López,Santa Fe,Centro de recepción Coronda,1,19,48
+Maíz,Chovet,San Lorenzo,Santa Fe,Centro de recepción Armstrong,1,28,18
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Planta Venado Tuerto,6,144,3
+Girasol,Teodelina,General López,Santa Fe,Centro de recepción San Genaro,1,28,8
+Trigo,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,3,79,146
+Sorgo,Coronda,Coronda,Santa Fe,Centro de recepción Tostado,2,63,77
+Maíz,Justiniano Posse,General San Martín,Córdoba,Puerto Malabrigo,2,57,61
+Soja,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Rufino,4,96,11
+Cebada,Rufino,Castellanos,Santa Fe,Centro de recepción Coronda,1,22,48
+Trigo,Hughes,General López,Santa Fe,Puerto de Rosario,5,113,73
+Maíz,Elortondo,Iriondo,Santa Fe,Planta Cañada de Gómez,2,42,0
+Maíz,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,1,27,0
+Cebada,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Casilda,2,59,66
+Maíz,Gálvez,San Jerónimo,Santa Fe,Puerto San Martín,2,57,54
+Sorgo,Chovet,San Lorenzo,Santa Fe,Puerto Malabrigo,1,29,32
+Trigo,Hughes,General López,Santa Fe,Planta Pergamino,2,55,2
+Girasol,Salto Grande,Iriondo,Santa Fe,Centro de recepción Armstrong,1,20,16
+Trigo,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,1,19,82
+Sorgo,Santa Fe,La Capital,Santa Fe,Puerto de Rosario,7,170,74
+Maíz,Venado Tuerto,General López,Santa Fe,Planta Pergamino,2,47,10
+Soja,Firmat,General López,Santa Fe,Planta Venado Tuerto,3,60,4
+Trigo,Tostado,General López,Santa Fe,Centro de recepción Murphy,1,25,8
+Trigo,Tostado,General López,Santa Fe,Puerto San Martín,2,49,54
+Girasol,Pergamino,Caseros,Santa Fe,Puerto Malabrigo,1,20,28
+Maíz,Firmat,General López,Santa Fe,Planta Cañada de Gómez,1,19,0
+Trigo,Chovet,San Lorenzo,Santa Fe,Planta Pergamino,1,20,0
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Tostado,4,102,132
+Girasol,Hughes,General López,Santa Fe,Puerto San Martín,2,58,53
+Girasol,San Genaro,Iriondo,Santa Fe,Planta Cañada de Gómez,1,32,0
+Maíz,Salto Grande,Iriondo,Santa Fe,Centro de recepción Rufino,2,59,24
+Sorgo,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,1,30,86
+Maíz,San Genaro,Iriondo,Santa Fe,Planta Venado Tuerto,2,55,9
+Sorgo,Tostado,General López,Santa Fe,Puerto Malabrigo,1,23,30
+Girasol,Coronda,Coronda,Santa Fe,Planta Cañada de Gómez,3,69,5
+Sorgo,Alcorta,Coronda,Santa Fe,Planta Venado Tuerto,1,32,0
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Casilda,1,28,74
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Elortondo,7,185,99
+Soja,Casilda,Caseros,Santa Fe,Planta Pergamino,3,70,7
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Tostado,4,113,86
+Girasol,Armstrong,Melero,Santa Fe,Puerto San Martín,2,57,54
+Cebada,Venado Tuerto,General López,Santa Fe,Puerto de Rosario,6,155,83
+Sorgo,Murphy,Castellanos,Santa Fe,Planta Cañada de Gómez,1,19,4
+Soja,Gálvez,San Jerónimo,Santa Fe,Planta Venado Tuerto,2,48,2
+Soja,San Genaro,Iriondo,Santa Fe,Centro de recepción Rufino,7,165,23
+Trigo,Teodelina,General López,Santa Fe,Planta Cañada de Gómez,3,67,10
+Maíz,Wheelwright,Caseros,Santa Fe,Centro de recepción Coronda,2,60,72
+Cebada,San Genaro,Iriondo,Santa Fe,Puerto de Rosario,3,81,75
+Trigo,Justiniano Posse,General San Martín,Córdoba,Puerto Malabrigo,2,57,59
+Maíz,Pergamino,Caseros,Santa Fe,Puerto San Martín,8,204,54
+Soja,Hughes,General López,Santa Fe,Centro de recepción Murphy,1,20,14
+Soja,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Rufino,2,47,12
+Maíz,Firmat,General López,Santa Fe,Centro de recepción San Genaro,1,21,0
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Tostado,2,57,74
+Soja,Wheelwright,Caseros,Santa Fe,Puerto San Martín,6,164,54
+Girasol,Salto Grande,Iriondo,Santa Fe,Puerto Malabrigo,1,31,18
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Coronda,2,49,69
+Cebada,Hughes,General López,Santa Fe,Puerto San Lorenzo,1,32,90
+Girasol,Pergamino,Caseros,Santa Fe,Planta Cañada de Gómez,5,112,7
+Soja,Wheelwright,Caseros,Santa Fe,Puerto San Lorenzo,6,137,156
+Maíz,Chovet,San Lorenzo,Santa Fe,Puerto de Rosario,2,54,70
+Sorgo,San Genaro,Iriondo,Santa Fe,Planta Pergamino,2,54,2
+Trigo,Firmat,General López,Santa Fe,Centro de recepción Rufino,1,25,22
+Maíz,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,7,169,182
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Centro de recepción San Genaro,1,30,4
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Elortondo,1,26,78
+Soja,Teodelina,General López,Santa Fe,Puerto de Rosario,4,89,62
+Maíz,Armstrong,Melero,Santa Fe,Centro de recepción Tostado,2,56,115
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Armstrong,1,29,4
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,1,24,24
+Trigo,Santa Fe,La Capital,Santa Fe,Planta Pergamino,2,49,1
+Girasol,Salto Grande,Iriondo,Santa Fe,Planta Pergamino,2,44,0
+Girasol,Armstrong,Melero,Santa Fe,Planta Cañada de Gómez,2,50,6
+Sorgo,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,2,39,126
+Maíz,Rosario,Rosario,Santa Fe,Centro de recepción Coronda,2,60,73
+Cebada,Venado Tuerto,General López,Santa Fe,Centro de recepción Elortondo,1,23,84
+Sorgo,Rufino,Castellanos,Santa Fe,Planta Pergamino,5,119,1
+Soja,Hughes,General López,Santa Fe,Centro de recepción Rufino,1,22,16
+Trigo,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Tostado,1,30,54
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Armstrong,1,23,12
+Girasol,San Genaro,Iriondo,Santa Fe,Planta Pergamino,1,30,0
+Girasol,Murphy,Castellanos,Santa Fe,Planta Venado Tuerto,1,25,0
+Trigo,Venado Tuerto,General López,Santa Fe,Centro de recepción Murphy,2,57,22
+Trigo,Arribeños,General San Martín,Córdoba,Planta Pergamino,4,95,7
+Soja,Elortondo,Iriondo,Santa Fe,Planta Venado Tuerto,2,51,2
+Soja,Coronda,Coronda,Santa Fe,Centro de recepción Rufino,1,32,18
+Soja,Elortondo,Iriondo,Santa Fe,Planta Pergamino,4,105,4
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,1,29,2
+Girasol,Coronda,Coronda,Santa Fe,Centro de recepción Tostado,1,20,46
+Sorgo,Alcorta,Coronda,Santa Fe,Puerto San Martín,1,22,54
+Girasol,Firmat,General López,Santa Fe,Planta Pergamino,1,29,2
+Soja,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Rufino,1,21,6
+Soja,Alcorta,Coronda,Santa Fe,Centro de recepción Casilda,1,29,82
+Trigo,Firmat,General López,Santa Fe,Centro de recepción Coronda,1,31,66
+Girasol,Pueblo San José,Iriondo,Santa Fe,Puerto San Martín,2,54,53
+Girasol,Pergamino,Caseros,Santa Fe,Centro de recepción Murphy,1,32,24
+Trigo,Wheelwright,Caseros,Santa Fe,Centro de recepción San Genaro,1,27,2
+Cebada,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,1,27,6
+Soja,Rufino,Castellanos,Santa Fe,Planta Pergamino,4,95,3
+Girasol,General Roca,General Alvear,Buenos Aires,Puerto de Rosario,4,99,80
+Soja,Coronda,Coronda,Santa Fe,Puerto Malabrigo,2,39,52
+Trigo,Venado Tuerto,General López,Santa Fe,Planta Pergamino,4,103,7
+Trigo,Hughes,General López,Santa Fe,Planta Venado Tuerto,2,44,11
+Soja,Santa Fe,La Capital,Santa Fe,Centro de recepción Rufino,1,26,12
+Soja,Pueblo San José,Iriondo,Santa Fe,Planta Venado Tuerto,1,25,2
+Trigo,Chovet,San Lorenzo,Santa Fe,Centro de recepción San Genaro,1,22,8
+Soja,Rosario,Rosario,Santa Fe,Planta Pergamino,5,126,4
+Maíz,Tostado,General López,Santa Fe,Puerto San Martín,1,18,54
+Sorgo,Salto Grande,Iriondo,Santa Fe,Puerto San Lorenzo,2,53,162
+Cebada,Armstrong,Melero,Santa Fe,Puerto de Rosario,3,76,81
+Maíz,Pergamino,Caseros,Santa Fe,Puerto Malabrigo,3,78,67
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción Tostado,1,24,52
+Girasol,Hughes,General López,Santa Fe,Planta Pergamino,1,22,2
+Girasol,Murphy,Castellanos,Santa Fe,Centro de recepción Rufino,1,30,4
+Girasol,Gálvez,San Jerónimo,Santa Fe,Planta Pergamino,1,29,2
+Sorgo,Hughes,General López,Santa Fe,Centro de recepción Casilda,1,28,84
+Soja,Casilda,Caseros,Santa Fe,Centro de recepción Elortondo,2,43,111
+Soja,Gálvez,San Jerónimo,Santa Fe,Puerto Malabrigo,2,50,67
+Maíz,Gálvez,San Jerónimo,Santa Fe,Planta Venado Tuerto,1,20,6
+Trigo,Teodelina,General López,Santa Fe,Puerto de Rosario,2,57,65
+Soja,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Armstrong,1,18,32
+Cebada,San Genaro,Iriondo,Santa Fe,Puerto Malabrigo,2,62,59
+Trigo,Alcorta,Coronda,Santa Fe,Centro de recepción Elortondo,1,23,96
+Maíz,Hughes,General López,Santa Fe,Puerto San Lorenzo,3,84,135
+Girasol,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,1,27,38
+Sorgo,Teodelina,General López,Santa Fe,Puerto San Martín,2,54,54
+Trigo,Pergamino,Caseros,Santa Fe,Centro de recepción Casilda,2,50,86
+Girasol,Rufino,Castellanos,Santa Fe,Centro de recepción Coronda,2,55,73
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Armstrong,2,55,61
+Maíz,Pergamino,Caseros,Santa Fe,Planta Venado Tuerto,4,104,6
+Maíz,General Roca,General Alvear,Buenos Aires,Puerto Malabrigo,1,23,40
+Soja,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Elortondo,1,29,86
+Trigo,Elortondo,Iriondo,Santa Fe,Planta Venado Tuerto,1,24,18
+Girasol,Justiniano Posse,General San Martín,Córdoba,Puerto Malabrigo,1,28,42
+Maíz,Tostado,General López,Santa Fe,Planta Venado Tuerto,2,58,19
+Trigo,Pergamino,Caseros,Santa Fe,Centro de recepción Tostado,1,24,46
+Sorgo,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,1,30,122
+Cebada,Justiniano Posse,General San Martín,Córdoba,Planta Cañada de Gómez,1,28,0
+Soja,Firmat,General López,Santa Fe,Planta Pergamino,1,30,0
+Maíz,Santa Fe,La Capital,Santa Fe,Centro de recepción Rufino,1,19,12
+Soja,Venado Tuerto,General López,Santa Fe,Centro de recepción San Genaro,2,52,44
+Girasol,Venado Tuerto,General López,Santa Fe,Puerto San Martín,2,55,54
+Girasol,Casilda,Caseros,Santa Fe,Puerto San Martín,2,44,52
+Maíz,Alcorta,Coronda,Santa Fe,Planta Cañada de Gómez,2,43,1
+Trigo,Tostado,General López,Santa Fe,Centro de recepción Coronda,1,19,60
+Girasol,Firmat,General López,Santa Fe,Puerto San Martín,2,50,53
+Maíz,Rosario,Rosario,Santa Fe,Centro de recepción Murphy,2,50,13
+Girasol,Armstrong,Melero,Santa Fe,Puerto San Lorenzo,2,38,167
+Cebada,Armstrong,Melero,Santa Fe,Puerto Malabrigo,1,26,44
+Trigo,Rosario,Rosario,Santa Fe,Centro de recepción Rufino,1,19,14
+Cebada,Gálvez,San Jerónimo,Santa Fe,Puerto de Rosario,2,37,79
+Maíz,Pueblo San José,Iriondo,Santa Fe,Planta Cañada de Gómez,1,31,6
+Trigo,Pergamino,Caseros,Santa Fe,Centro de recepción Coronda,3,77,67
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción San Genaro,1,25,2
+Cebada,Teodelina,General López,Santa Fe,Planta Cañada de Gómez,1,21,2
+Maíz,Justiniano Posse,General San Martín,Córdoba,Planta Cañada de Gómez,2,41,3
+Sorgo,Santa Fe,La Capital,Santa Fe,Planta Pergamino,3,68,5
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Rufino,1,20,18
+Soja,Teodelina,General López,Santa Fe,Puerto San Lorenzo,2,51,167
+Sorgo,Wheelwright,Caseros,Santa Fe,Puerto San Martín,1,25,54
+Maíz,San Genaro,Iriondo,Santa Fe,Puerto Malabrigo,1,30,48
+Girasol,Casilda,Caseros,Santa Fe,Planta Pergamino,2,48,1
+Girasol,Firmat,General López,Santa Fe,Centro de recepción Murphy,1,28,22
+Sorgo,Hughes,General López,Santa Fe,Puerto San Lorenzo,3,77,144
+Girasol,Rosario,Rosario,Santa Fe,Planta Pergamino,4,98,1
+Soja,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Casilda,3,72,81
+Maíz,Armstrong,Melero,Santa Fe,Centro de recepción Coronda,1,27,70
+Girasol,Wheelwright,Caseros,Santa Fe,Puerto San Martín,1,31,54
+Cebada,Hughes,General López,Santa Fe,Planta Venado Tuerto,1,23,10
+Trigo,Santa Fe,La Capital,Santa Fe,Centro de recepción Rufino,2,40,30
+Girasol,Venado Tuerto,General López,Santa Fe,Centro de recepción Tostado,1,24,48
+Sorgo,Venado Tuerto,General López,Santa Fe,Centro de recepción Elortondo,1,24,80
+Trigo,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,2,54,9
+Soja,Teodelina,General López,Santa Fe,Puerto San Martín,3,81,54
+Girasol,Teodelina,General López,Santa Fe,Puerto de Rosario,1,20,76
+Trigo,Coronda,Coronda,Santa Fe,Centro de recepción Casilda,1,20,76
+Soja,Murphy,Castellanos,Santa Fe,Planta Pergamino,7,168,3
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,1,30,14
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Rufino,2,54,14
+Girasol,Santa Fe,La Capital,Santa Fe,Planta Pergamino,2,52,3
+Maíz,Hughes,General López,Santa Fe,Puerto de Rosario,5,113,77
+Cebada,Murphy,Castellanos,Santa Fe,Planta Cañada de Gómez,1,32,10
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Rufino,3,81,13
+Maíz,Armstrong,Melero,Santa Fe,Centro de recepción San Genaro,2,48,69
+Soja,Teodelina,General López,Santa Fe,Puerto Malabrigo,1,30,52
+Trigo,San Genaro,Iriondo,Santa Fe,Centro de recepción Tostado,2,43,60
+Sorgo,Firmat,General López,Santa Fe,Centro de recepción Armstrong,1,26,62
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,2,56,1
+Trigo,Pergamino,Caseros,Santa Fe,Puerto Malabrigo,4,102,82
+Trigo,Justiniano Posse,General San Martín,Córdoba,Puerto San Lorenzo,1,29,134
+Cebada,Chovet,San Lorenzo,Santa Fe,Puerto San Lorenzo,1,19,134
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto San Martín,1,31,54
+Maíz,Arribeños,General San Martín,Córdoba,Centro de recepción Casilda,2,50,74
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Armstrong,1,31,70
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Coronda,2,54,61
+Girasol,Rosario,Rosario,Santa Fe,Centro de recepción Murphy,1,29,0
+Maíz,Teodelina,General López,Santa Fe,Puerto San Lorenzo,2,49,147
+Cebada,General Roca,General Alvear,Buenos Aires,Puerto de Rosario,1,27,82
+Sorgo,Santa Fe,La Capital,Santa Fe,Puerto San Lorenzo,2,63,153
+Maíz,Salto Grande,Iriondo,Santa Fe,Puerto Malabrigo,1,28,52
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción Murphy,4,97,5
+Sorgo,Wheelwright,Caseros,Santa Fe,Centro de recepción Casilda,1,32,84
+Soja,Salto Grande,Iriondo,Santa Fe,Planta Cañada de Gómez,3,74,7
+Soja,Tostado,General López,Santa Fe,Planta Venado Tuerto,1,28,14
+Trigo,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Armstrong,1,21,72
+Cebada,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,1,32,84
+Maíz,Wheelwright,Caseros,Santa Fe,Puerto Malabrigo,1,30,54
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Tostado,2,50,119
+Maíz,Alcorta,Coronda,Santa Fe,Planta Pergamino,1,18,8
+Sorgo,Firmat,General López,Santa Fe,Planta Venado Tuerto,1,27,18
+Cebada,Chovet,San Lorenzo,Santa Fe,Centro de recepción San Genaro,1,28,28
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Elortondo,1,25,98
+Cebada,Santa Fe,La Capital,Santa Fe,Planta Pergamino,2,41,10
+Cebada,Pergamino,Caseros,Santa Fe,Puerto de Rosario,2,54,79
+Maíz,Casilda,Caseros,Santa Fe,Planta Pergamino,2,60,9
+Maíz,Santa Fe,La Capital,Santa Fe,Puerto Malabrigo,2,46,60
+Cebada,General Roca,General Alvear,Buenos Aires,Planta Venado Tuerto,2,61,15
+Soja,Santa Fe,La Capital,Santa Fe,Centro de recepción Murphy,2,47,2
+Sorgo,Pergamino,Caseros,Santa Fe,Centro de recepción Tostado,1,21,56
+Maíz,Tostado,General López,Santa Fe,Puerto San Lorenzo,3,79,186
+Sorgo,General Roca,General Alvear,Buenos Aires,Puerto San Martín,1,24,54
+Girasol,Armstrong,Melero,Santa Fe,Planta Pergamino,2,48,8
+Cebada,Santa Fe,La Capital,Santa Fe,Centro de recepción Casilda,1,19,56
+Maíz,Elortondo,Iriondo,Santa Fe,Centro de recepción San Genaro,1,30,34
+Cebada,Teodelina,General López,Santa Fe,Puerto San Martín,2,47,54
+Cebada,Coronda,Coronda,Santa Fe,Puerto de Rosario,2,50,88
+Girasol,Pergamino,Caseros,Santa Fe,Planta Venado Tuerto,3,73,11
+Maíz,Armstrong,Melero,Santa Fe,Planta Pergamino,3,65,9
+Maíz,Wheelwright,Caseros,Santa Fe,Planta Venado Tuerto,2,44,17
+Sorgo,Salto Grande,Iriondo,Santa Fe,Puerto San Martín,1,31,54
+Sorgo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,1,26,60
+Maíz,Tostado,General López,Santa Fe,Centro de recepción Armstrong,1,29,88
+Girasol,Teodelina,General López,Santa Fe,Puerto San Martín,2,47,54
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Puerto de Rosario,1,19,84
+Soja,Tostado,General López,Santa Fe,Centro de recepción Casilda,1,29,52
+Sorgo,Elortondo,Iriondo,Santa Fe,Centro de recepción San Genaro,1,28,36
+Cebada,Santa Fe,La Capital,Santa Fe,Centro de recepción Murphy,1,32,0
+Trigo,Armstrong,Melero,Santa Fe,Puerto San Martín,2,54,54
+Cebada,Murphy,Castellanos,Santa Fe,Planta Pergamino,1,25,22
+Trigo,Murphy,Castellanos,Santa Fe,Planta Venado Tuerto,1,22,28
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Coronda,2,42,58
+Cebada,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,1,31,62
+Trigo,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,2,55,8
+Trigo,Wheelwright,Caseros,Santa Fe,Centro de recepción Elortondo,1,22,110
+Cebada,Hughes,General López,Santa Fe,Planta Cañada de Gómez,2,40,10
+Maíz,Alcorta,Coronda,Santa Fe,Centro de recepción Murphy,1,18,2
+Cebada,Pergamino,Caseros,Santa Fe,Planta Venado Tuerto,2,59,13
+Girasol,Arribeños,General San Martín,Córdoba,Centro de recepción Murphy,1,23,0
+Soja,Chovet,San Lorenzo,Santa Fe,Centro de recepción Armstrong,3,75,86
+Soja,Wheelwright,Caseros,Santa Fe,Planta Pergamino,2,45,12
+Maíz,Hughes,General López,Santa Fe,Centro de recepción Tostado,1,27,72
+Sorgo,Venado Tuerto,General López,Santa Fe,Planta Pergamino,3,71,7
+Trigo,Armstrong,Melero,Santa Fe,Planta Venado Tuerto,1,24,30
+Soja,Firmat,General López,Santa Fe,Centro de recepción Casilda,1,22,58
+Girasol,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,1,25,152
+Trigo,General Roca,General Alvear,Buenos Aires,Puerto San Martín,1,22,54
+Girasol,Tostado,General López,Santa Fe,Planta Cañada de Gómez,3,82,6
+Cebada,Rufino,Castellanos,Santa Fe,Planta Pergamino,2,48,5
+Girasol,Rufino,Castellanos,Santa Fe,Puerto San Lorenzo,4,95,195
+Trigo,Wheelwright,Caseros,Santa Fe,Puerto San Martín,2,58,54
+Soja,Gálvez,San Jerónimo,Santa Fe,Planta Pergamino,2,39,6
+Trigo,Chovet,San Lorenzo,Santa Fe,Centro de recepción Rufino,1,26,18
+Maíz,Salto Grande,Iriondo,Santa Fe,Centro de recepción San Genaro,2,50,72
+Soja,Teodelina,General López,Santa Fe,Centro de recepción Armstrong,2,49,104
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Coronda,1,29,56
+Trigo,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,2,55,2
+Girasol,Rufino,Castellanos,Santa Fe,Puerto Malabrigo,1,30,66
+Sorgo,Gálvez,San Jerónimo,Santa Fe,Planta Venado Tuerto,1,31,22
+Trigo,Elortondo,Iriondo,Santa Fe,Centro de recepción Murphy,1,20,0
+Sorgo,Venado Tuerto,General López,Santa Fe,Planta Cañada de Gómez,3,68,3
+Trigo,Elortondo,Iriondo,Santa Fe,Centro de recepción Casilda,1,30,70
+Girasol,Pergamino,Caseros,Santa Fe,Centro de recepción Coronda,1,28,52
+Trigo,Coronda,Coronda,Santa Fe,Centro de recepción Armstrong,1,28,82
+Maíz,Alcorta,Coronda,Santa Fe,Puerto San Martín,1,22,54
+Maíz,Santa Fe,La Capital,Santa Fe,Centro de recepción Murphy,1,29,2
+Trigo,Pueblo San José,Iriondo,Santa Fe,Puerto Malabrigo,1,22,72
+Girasol,Gálvez,San Jerónimo,Santa Fe,Centro de recepción San Genaro,1,27,56
+Soja,Tostado,General López,Santa Fe,Puerto San Lorenzo,4,107,197
+Maíz,Teodelina,General López,Santa Fe,Puerto de Rosario,2,60,79
+Girasol,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Casilda,1,27,62
+Sorgo,Armstrong,Melero,Santa Fe,Puerto de Rosario,2,52,88
+Soja,Santa Fe,La Capital,Santa Fe,Planta Cañada de Gómez,2,48,9
+Sorgo,Casilda,Caseros,Santa Fe,Centro de recepción Rufino,1,21,24
+Soja,General Roca,General Alvear,Buenos Aires,Planta Venado Tuerto,2,48,9
+Maíz,Firmat,General López,Santa Fe,Centro de recepción Murphy,1,30,2
+Sorgo,Gálvez,San Jerónimo,Santa Fe,Planta Pergamino,1,30,0
+Cebada,Casilda,Caseros,Santa Fe,Centro de recepción Coronda,2,47,70
+Girasol,Santa Fe,La Capital,Santa Fe,Planta Venado Tuerto,3,57,11
+Cebada,Teodelina,General López,Santa Fe,Centro de recepción Tostado,1,27,84
+Maíz,Chovet,San Lorenzo,Santa Fe,Centro de recepción Casilda,1,25,64
+Soja,Hughes,General López,Santa Fe,Centro de recepción Coronda,2,51,68
+Trigo,Rufino,Castellanos,Santa Fe,Centro de recepción San Genaro,1,25,70
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Planta Cañada de Gómez,1,31,10
+Girasol,Teodelina,General López,Santa Fe,Planta Venado Tuerto,3,72,7
+Trigo,General Roca,General Alvear,Buenos Aires,Puerto de Rosario,1,29,88
+Soja,Salto Grande,Iriondo,Santa Fe,Planta Pergamino,3,71,4
+Maíz,General Roca,General Alvear,Buenos Aires,Centro de recepción Rufino,1,26,26
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Puerto Malabrigo,2,39,83
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción San Genaro,1,25,72
+Girasol,Rufino,Castellanos,Santa Fe,Planta Cañada de Gómez,4,94,1
+Maíz,Arribeños,General San Martín,Córdoba,Planta Pergamino,1,24,0
+Trigo,Santa Fe,La Capital,Santa Fe,Planta Venado Tuerto,3,72,9
+Maíz,General Roca,General Alvear,Buenos Aires,Centro de recepción Murphy,1,19,0
+Girasol,Casilda,Caseros,Santa Fe,Puerto San Lorenzo,1,30,166
+Maíz,Chovet,San Lorenzo,Santa Fe,Planta Pergamino,1,23,0
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Rufino,1,26,34
+Trigo,Santa Fe,La Capital,Santa Fe,Centro de recepción Armstrong,1,21,102
+Cebada,Elortondo,Iriondo,Santa Fe,Puerto Malabrigo,2,52,96
+Maíz,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Casilda,1,25,80
+Girasol,Pueblo San José,Iriondo,Santa Fe,Planta Pergamino,1,27,2
+Girasol,Armstrong,Melero,Santa Fe,Puerto de Rosario,1,30,92
+Maíz,General Roca,General Alvear,Buenos Aires,Planta Cañada de Gómez,1,23,0
+Cebada,Alcorta,Coronda,Santa Fe,Centro de recepción San Genaro,1,30,78
+Soja,Santa Fe,La Capital,Santa Fe,Centro de recepción Tostado,1,25,92
+Maíz,San Genaro,Iriondo,Santa Fe,Planta Pergamino,1,31,0
+Cebada,Rosario,Rosario,Santa Fe,Centro de recepción Casilda,1,20,72
+Soja,Hughes,General López,Santa Fe,Centro de recepción Armstrong,4,110,90
+Soja,Gálvez,San Jerónimo,Santa Fe,Planta Cañada de Gómez,1,28,2
+Maíz,San Genaro,Iriondo,Santa Fe,Puerto San Lorenzo,2,43,190
+Cebada,Teodelina,General López,Santa Fe,Puerto de Rosario,2,48,91
+Girasol,Gálvez,San Jerónimo,Santa Fe,Planta Cañada de Gómez,2,57,3
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Casilda,2,53,70
+Soja,Alcorta,Coronda,Santa Fe,Centro de recepción Tostado,1,25,98
+Trigo,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,2,45,90
+Maíz,Hughes,General López,Santa Fe,Planta Venado Tuerto,1,18,4
+Girasol,Alcorta,Coronda,Santa Fe,Planta Pergamino,2,54,1
+Soja,Tostado,General López,Santa Fe,Centro de recepción Rufino,2,58,28
+Sorgo,Casilda,Caseros,Santa Fe,Planta Pergamino,1,29,4
+Soja,Chovet,San Lorenzo,Santa Fe,Planta Venado Tuerto,1,32,2
+Girasol,Coronda,Coronda,Santa Fe,Puerto de Rosario,1,23,92
+Trigo,Rosario,Rosario,Santa Fe,Planta Pergamino,2,41,5
+Soja,Teodelina,General López,Santa Fe,Centro de recepción Coronda,1,31,86
+Soja,Hughes,General López,Santa Fe,Puerto Malabrigo,3,79,96
+Soja,Santa Fe,La Capital,Santa Fe,Planta Pergamino,2,45,5
+Maíz,San Genaro,Iriondo,Santa Fe,Centro de recepción Rufino,1,19,52
+Trigo,Pergamino,Caseros,Santa Fe,Centro de recepción Armstrong,1,22,116
+Soja,Hughes,General López,Santa Fe,Planta Venado Tuerto,4,93,4
+Soja,Arribeños,General San Martín,Córdoba,Planta Pergamino,1,24,4
+Sorgo,General Roca,General Alvear,Buenos Aires,Planta Cañada de Gómez,1,21,4
+Trigo,Alcorta,Coronda,Santa Fe,Planta Venado Tuerto,1,25,10
+Trigo,Tostado,General López,Santa Fe,Puerto San Lorenzo,4,103,201
+Sorgo,Coronda,Coronda,Santa Fe,Planta Pergamino,1,21,6
+Cebada,Alcorta,Coronda,Santa Fe,Centro de recepción Murphy,1,25,0
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción Elortondo,2,47,128
+Cebada,San Genaro,Iriondo,Santa Fe,Planta Venado Tuerto,1,29,16
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Rufino,3,70,30
+Cebada,Coronda,Coronda,Santa Fe,Puerto Malabrigo,1,29,98
+Soja,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Murphy,2,50,9
+Girasol,Pueblo San José,Iriondo,Santa Fe,Centro de recepción San Genaro,1,28,80
+Cebada,Santa Fe,La Capital,Santa Fe,Puerto Malabrigo,1,21,102
+Trigo,Arribeños,General San Martín,Córdoba,Centro de recepción Coronda,1,23,82
+Maíz,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Elortondo,2,52,134
+Cebada,Casilda,Caseros,Santa Fe,Planta Pergamino,1,22,2
+Maíz,Pergamino,Caseros,Santa Fe,Centro de recepción Armstrong,2,52,78
+Cebada,Murphy,Castellanos,Santa Fe,Puerto San Lorenzo,1,19,182
+Girasol,Gálvez,San Jerónimo,Santa Fe,Planta Venado Tuerto,1,24,14
+Trigo,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Casilda,1,26,76
+Trigo,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Elortondo,1,19,138
+Girasol,Arribeños,General San Martín,Córdoba,Puerto de Rosario,2,46,92
+Soja,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Murphy,1,31,2
+Sorgo,Hughes,General López,Santa Fe,Puerto Malabrigo,1,32,108
+Cebada,Casilda,Caseros,Santa Fe,Planta Venado Tuerto,1,30,20
+Maíz,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Rufino,1,19,44
+Girasol,Firmat,General López,Santa Fe,Puerto Malabrigo,1,26,104
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Planta Pergamino,1,32,4
+Soja,Alcorta,Coronda,Santa Fe,Planta Venado Tuerto,1,30,18
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción San Genaro,1,21,86
+Soja,Teodelina,General López,Santa Fe,Planta Pergamino,2,54,0
+Maíz,Rufino,Castellanos,Santa Fe,Planta Pergamino,1,27,0
+Soja,Firmat,General López,Santa Fe,Centro de recepción Murphy,2,61,6
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción Casilda,1,21,84
+Soja,Hughes,General López,Santa Fe,Centro de recepción Elortondo,1,27,130
+Sorgo,Wheelwright,Caseros,Santa Fe,Centro de recepción Tostado,1,27,128
+Maíz,Salto Grande,Iriondo,Santa Fe,Centro de recepción Armstrong,1,19,52
+Girasol,Justiniano Posse,General San Martín,Córdoba,Planta Pergamino,1,18,2
+Girasol,Teodelina,General López,Santa Fe,Centro de recepción Murphy,2,43,6
+Soja,Salto Grande,Iriondo,Santa Fe,Centro de recepción Rufino,2,60,11
+Trigo,San Genaro,Iriondo,Santa Fe,Puerto San Lorenzo,3,72,205
+Soja,Murphy,Castellanos,Santa Fe,Centro de recepción Coronda,1,25,66
+Girasol,Pergamino,Caseros,Santa Fe,Centro de recepción San Genaro,1,26,94
+Trigo,Chovet,San Lorenzo,Santa Fe,Puerto Malabrigo,1,32,106
+Girasol,Hughes,General López,Santa Fe,Planta Venado Tuerto,1,22,12
+Trigo,San Genaro,Iriondo,Santa Fe,Centro de recepción Coronda,1,29,64
+Trigo,Pergamino,Caseros,Santa Fe,Planta Venado Tuerto,1,29,12
+Trigo,Teodelina,General López,Santa Fe,Puerto San Martín,2,59,54
+Sorgo,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Murphy,1,24,0
+Girasol,Santa Fe,La Capital,Santa Fe,Centro de recepción Rufino,1,20,20
+Sorgo,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,1,25,106
+Sorgo,Gálvez,San Jerónimo,Santa Fe,Planta Cañada de Gómez,1,26,2
+Trigo,Casilda,Caseros,Santa Fe,Planta Pergamino,1,19,10
+Soja,Teodelina,General López,Santa Fe,Centro de recepción Casilda,1,21,70
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Tostado,1,30,140
+Trigo,General Roca,General Alvear,Buenos Aires,Centro de recepción Armstrong,1,26,58
+Maíz,Firmat,General López,Santa Fe,Puerto San Lorenzo,1,21,202
+Maíz,Alcorta,Coronda,Santa Fe,Puerto Malabrigo,1,24,108
+Trigo,Rosario,Rosario,Santa Fe,Centro de recepción Casilda,1,21,78
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Armstrong,1,30,66
+Trigo,Alcorta,Coronda,Santa Fe,Planta Pergamino,2,50,1
+Trigo,Coronda,Coronda,Santa Fe,Planta Venado Tuerto,2,39,3
+Cebada,Teodelina,General López,Santa Fe,Centro de recepción Rufino,1,27,6
+Soja,Coronda,Coronda,Santa Fe,Planta Pergamino,1,30,2
+Soja,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Casilda,1,19,60
+Soja,Firmat,General López,Santa Fe,Centro de recepción San Genaro,1,32,104
+Trigo,Salto Grande,Iriondo,Santa Fe,Puerto San Martín,1,18,54
+Trigo,Rosario,Rosario,Santa Fe,Planta Venado Tuerto,1,28,4
+Girasol,Arribeños,General San Martín,Córdoba,Centro de recepción Coronda,1,22,64
+Girasol,Casilda,Caseros,Santa Fe,Puerto Malabrigo,1,27,108
+Maíz,Salto Grande,Iriondo,Santa Fe,Planta Cañada de Gómez,2,48,3
+Sorgo,Arribeños,General San Martín,Córdoba,Puerto San Lorenzo,1,20,208
+Girasol,Pueblo San José,Iriondo,Santa Fe,Planta Cañada de Gómez,2,39,3
+Sorgo,Venado Tuerto,General López,Santa Fe,Puerto San Martín,1,27,54
+Cebada,Pergamino,Caseros,Santa Fe,Puerto Malabrigo,1,25,102
+Soja,Coronda,Coronda,Santa Fe,Planta Venado Tuerto,1,22,2
+Soja,Arribeños,General San Martín,Córdoba,Centro de recepción Rufino,1,20,6
+Maíz,Rosario,Rosario,Santa Fe,Centro de recepción Elortondo,1,29,126
+Cebada,San Genaro,Iriondo,Santa Fe,Puerto San Lorenzo,1,30,210
+Soja,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Tostado,2,50,150
+Trigo,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Armstrong,1,24,66
+Soja,Rufino,Castellanos,Santa Fe,Centro de recepción Coronda,2,46,78
+Maíz,Santa Fe,La Capital,Santa Fe,Centro de recepción San Genaro,1,24,112
+Cebada,Arribeños,General San Martín,Córdoba,Centro de recepción Rufino,1,29,8
+Trigo,Teodelina,General López,Santa Fe,Puerto San Lorenzo,1,26,210
+Maíz,Pueblo San José,Iriondo,Santa Fe,Centro de recepción Murphy,1,31,6
+Maíz,Murphy,Castellanos,Santa Fe,Puerto Malabrigo,1,19,92
+Girasol,Justiniano Posse,General San Martín,Córdoba,Puerto San Lorenzo,1,30,210
+Girasol,Tostado,General López,Santa Fe,Puerto San Martín,1,23,54
+Soja,General Roca,General Alvear,Buenos Aires,Planta Cañada de Gómez,1,32,2
+Sorgo,Teodelina,General López,Santa Fe,Planta Cañada de Gómez,1,22,4
+Girasol,Pergamino,Caseros,Santa Fe,Centro de recepción Rufino,1,25,8
+Trigo,Hughes,General López,Santa Fe,Centro de recepción San Genaro,1,31,120
+Girasol,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,1,25,2
+Cebada,Tostado,General López,Santa Fe,Puerto San Martín,1,26,54
+Trigo,Wheelwright,Caseros,Santa Fe,Puerto San Lorenzo,1,27,208
+Girasol,Rosario,Rosario,Santa Fe,Centro de recepción Rufino,1,25,12
+Girasol,San Genaro,Iriondo,Santa Fe,Centro de recepción Coronda,1,22,78
+Maíz,Coronda,Coronda,Santa Fe,Puerto San Martín,1,26,54
+Trigo,General Roca,General Alvear,Buenos Aires,Puerto San Lorenzo,3,66,209
+Sorgo,Elortondo,Iriondo,Santa Fe,Planta Pergamino,2,56,0
+Maíz,Firmat,General López,Santa Fe,Planta Venado Tuerto,1,25,2
+Sorgo,Pergamino,Caseros,Santa Fe,Centro de recepción Casilda,1,28,76
+Sorgo,Pergamino,Caseros,Santa Fe,Puerto San Martín,1,27,52
+Cebada,Santa Fe,La Capital,Santa Fe,Puerto San Martín,2,56,53
+Cebada,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Elortondo,1,20,130
+Maíz,General Roca,General Alvear,Buenos Aires,Planta Pergamino,2,54,0
+Cebada,Wheelwright,Caseros,Santa Fe,Centro de recepción Casilda,1,21,80
+Maíz,Venado Tuerto,General López,Santa Fe,Centro de recepción Coronda,2,43,68
+Cebada,Teodelina,General López,Santa Fe,Centro de recepción San Genaro,1,24,124
+Cebada,Pueblo San José,Iriondo,Santa Fe,Puerto San Martín,1,23,52
+Maíz,Firmat,General López,Santa Fe,Puerto Malabrigo,1,19,100
+Girasol,Venado Tuerto,General López,Santa Fe,Planta Pergamino,1,26,0
+Trigo,Coronda,Coronda,Santa Fe,Puerto San Martín,1,32,54
+Trigo,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Elortondo,1,19,120
+Girasol,Rosario,Rosario,Santa Fe,Centro de recepción Tostado,1,28,160
+Soja,Santa Fe,La Capital,Santa Fe,Centro de recepción San Genaro,2,52,119
+Sorgo,Alcorta,Coronda,Santa Fe,Planta Cañada de Gómez,1,20,0
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción Elortondo,1,20,128
+Trigo,Gálvez,San Jerónimo,Santa Fe,Planta Pergamino,1,27,0
+Trigo,Wheelwright,Caseros,Santa Fe,Centro de recepción Rufino,1,20,28
+Trigo,Gálvez,San Jerónimo,Santa Fe,Centro de recepción Armstrong,1,28,82
+Girasol,Murphy,Castellanos,Santa Fe,Centro de recepción Casilda,1,23,88
+Cebada,Murphy,Castellanos,Santa Fe,Centro de recepción Coronda,1,25,70
+Trigo,General Roca,General Alvear,Buenos Aires,Centro de recepción Tostado,1,26,168
+Trigo,Tostado,General López,Santa Fe,Puerto Malabrigo,1,21,92
+Maíz,Santa Fe,La Capital,Santa Fe,Planta Pergamino,1,21,0
+Maíz,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Rufino,1,27,30
+Trigo,Justiniano Posse,General San Martín,Córdoba,Planta Venado Tuerto,1,32,0
+Girasol,Cañada de Gómez,Cañada de Gómez,Santa Fe,Centro de recepción Murphy,1,27,0
+Girasol,Salto Grande,Iriondo,Santa Fe,Puerto San Lorenzo,1,21,210
+Cebada,Coronda,Coronda,Santa Fe,Planta Cañada de Gómez,1,31,0
+Girasol,Rufino,Castellanos,Santa Fe,Centro de recepción Armstrong,1,26,88
+Girasol,Arribeños,General San Martín,Córdoba,Planta Pergamino,1,26,0
+Girasol,Pergamino,Caseros,Santa Fe,Puerto San Lorenzo,2,57,210
+Maíz,Murphy,Castellanos,Santa Fe,Planta Pergamino,1,21,0
+Maíz,Hughes,General López,Santa Fe,Centro de recepción Rufino,1,27,32
+Girasol,Elortondo,Iriondo,Santa Fe,Centro de recepción Casilda,1,22,86
+Maíz,Rufino,Castellanos,Santa Fe,Centro de recepción San Genaro,1,27,122
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Elortondo,1,24,120
+Maíz,Elortondo,Iriondo,Santa Fe,Puerto Malabrigo,1,25,96
+Cebada,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,1,26,2
+Soja,Hughes,General López,Santa Fe,Centro de recepción Casilda,2,57,88
+Girasol,Venado Tuerto,General López,Santa Fe,Puerto Malabrigo,1,30,94
+Maíz,Arribeños,General San Martín,Córdoba,Centro de recepción Coronda,1,29,68
+Sorgo,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Elortondo,1,27,118
+Trigo,Salto Grande,Iriondo,Santa Fe,Puerto San Lorenzo,1,20,210
+Trigo,Rufino,Castellanos,Santa Fe,Centro de recepción Armstrong,1,21,88
+Cebada,San Genaro,Iriondo,Santa Fe,Puerto San Martín,1,29,54
+Sorgo,Salto Grande,Iriondo,Santa Fe,Centro de recepción Rufino,1,28,26
+Trigo,Casilda,Caseros,Santa Fe,Centro de recepción San Genaro,1,22,106
+Sorgo,Teodelina,General López,Santa Fe,Puerto San Lorenzo,1,22,210
+Maíz,Gálvez,San Jerónimo,Santa Fe,Planta Cañada de Gómez,2,51,3
+Sorgo,Wheelwright,Caseros,Santa Fe,Centro de recepción Coronda,1,30,78
+Trigo,Chovet,San Lorenzo,Santa Fe,Planta Venado Tuerto,1,28,2
+Trigo,Alcorta,Coronda,Santa Fe,Centro de recepción Rufino,1,18,24
+Soja,Wheelwright,Caseros,Santa Fe,Centro de recepción Tostado,1,29,178
+Girasol,Armstrong,Melero,Santa Fe,Puerto Malabrigo,1,25,80
+Soja,Wheelwright,Caseros,Santa Fe,Planta Cañada de Gómez,1,25,8
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción Murphy,1,21,0
+Maíz,Chovet,San Lorenzo,Santa Fe,Centro de recepción Rufino,1,27,30
+Cebada,Teodelina,General López,Santa Fe,Puerto San Lorenzo,2,49,208
+Trigo,Rufino,Castellanos,Santa Fe,Centro de recepción Tostado,1,27,180
+Girasol,Hughes,General López,Santa Fe,Planta Cañada de Gómez,1,22,4
+Girasol,Rufino,Castellanos,Santa Fe,Centro de recepción Elortondo,1,22,110
+Trigo,Wheelwright,Caseros,Santa Fe,Puerto de Rosario,1,24,76
+Sorgo,Rufino,Castellanos,Santa Fe,Centro de recepción San Genaro,1,29,118
+Trigo,General Roca,General Alvear,Buenos Aires,Centro de recepción Casilda,1,21,80
+Girasol,Chovet,San Lorenzo,Santa Fe,Centro de recepción Coronda,1,30,70
+Trigo,Elortondo,Iriondo,Santa Fe,Centro de recepción San Genaro,1,24,126
+Sorgo,Arribeños,General San Martín,Córdoba,Planta Cañada de Gómez,1,19,0
+Maíz,Pueblo San José,Iriondo,Santa Fe,Planta Venado Tuerto,1,31,0
+Trigo,General Roca,General Alvear,Buenos Aires,Centro de recepción Rufino,1,21,30
+Soja,Firmat,General López,Santa Fe,Centro de recepción Armstrong,1,30,102
+Soja,Wheelwright,Caseros,Santa Fe,Puerto Malabrigo,1,23,78
+Sorgo,Firmat,General López,Santa Fe,Centro de recepción Rufino,1,31,12
+Girasol,Wheelwright,Caseros,Santa Fe,Centro de recepción Tostado,1,32,162
+Trigo,Hughes,General López,Santa Fe,Puerto San Martín,1,32,52
+Cebada,Firmat,General López,Santa Fe,Planta Pergamino,1,29,8
+Girasol,Hughes,General López,Santa Fe,Centro de recepción Elortondo,1,23,116
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Murphy,1,21,2
+Sorgo,Pergamino,Caseros,Santa Fe,Centro de recepción Murphy,1,21,2
+Maíz,Coronda,Coronda,Santa Fe,Centro de recepción Rufino,1,19,14
+Cebada,Chovet,San Lorenzo,Santa Fe,Centro de recepción Tostado,1,25,154
+Girasol,General Roca,General Alvear,Buenos Aires,Puerto Malabrigo,1,20,82
+Girasol,Rufino,Castellanos,Santa Fe,Planta Pergamino,2,47,3
+Girasol,Hughes,General López,Santa Fe,Centro de recepción Murphy,1,31,2
+Maíz,Tostado,General López,Santa Fe,Centro de recepción Casilda,1,28,92
+Girasol,Elortondo,Iriondo,Santa Fe,Planta Pergamino,1,31,10
+Soja,Wheelwright,Caseros,Santa Fe,Planta Venado Tuerto,1,22,0
+Girasol,Justiniano Posse,General San Martín,Córdoba,Planta Venado Tuerto,1,30,2
+Trigo,Wheelwright,Caseros,Santa Fe,Centro de recepción Coronda,1,31,78
+Cebada,Hughes,General López,Santa Fe,Centro de recepción Tostado,1,18,162
+Sorgo,Venado Tuerto,General López,Santa Fe,Centro de recepción Casilda,1,22,94
+Soja,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Rufino,1,18,20
+Trigo,Tostado,General López,Santa Fe,Centro de recepción Armstrong,1,19,60
+Trigo,Gálvez,San Jerónimo,Santa Fe,Puerto de Rosario,1,25,42
+Girasol,Rosario,Rosario,Santa Fe,Centro de recepción Casilda,1,23,102
+Trigo,Hughes,General López,Santa Fe,Puerto Malabrigo,1,19,84
+Trigo,Armstrong,Melero,Santa Fe,Centro de recepción Coronda,1,23,74
+Girasol,Venado Tuerto,General López,Santa Fe,Centro de recepción San Genaro,1,30,132
+Trigo,Alcorta,Coronda,Santa Fe,Puerto Malabrigo,1,25,86
+Soja,General Roca,General Alvear,Buenos Aires,Centro de recepción Casilda,1,26,96
+Soja,Firmat,General López,Santa Fe,Centro de recepción Tostado,1,27,168
+Trigo,Justiniano Posse,General San Martín,Córdoba,Centro de recepción Coronda,1,24,80

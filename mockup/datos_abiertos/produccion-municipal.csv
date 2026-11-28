@@ -1,0 +1,151 @@
+﻿municipio,departamento,provincia,cosecha,toneladas_campana_kt,lat,lng
+Rosario,Rosario,Santa Fe,Soja,300,-32.9468,-60.6393
+Rosario,Rosario,Santa Fe,Maíz,250,-32.9468,-60.6393
+Rosario,Rosario,Santa Fe,Trigo,200,-32.9468,-60.6393
+Rosario,Rosario,Santa Fe,Sorgo,100,-32.9468,-60.6393
+Rosario,Rosario,Santa Fe,Girasol,60,-32.9468,-60.6393
+Rosario,Rosario,Santa Fe,Cebada,80,-32.9468,-60.6393
+Pergamino,Caseros,Santa Fe,Soja,2400,-33.8945,-60.573
+Pergamino,Caseros,Santa Fe,Maíz,900,-33.8945,-60.573
+Pergamino,Caseros,Santa Fe,Trigo,420,-33.8945,-60.573
+Pergamino,Caseros,Santa Fe,Sorgo,120,-33.8945,-60.573
+Pergamino,Caseros,Santa Fe,Girasol,180,-33.8945,-60.573
+Pergamino,Caseros,Santa Fe,Cebada,60,-33.8945,-60.573
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Soja,1500,-32.1594,-61.4736
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Maíz,800,-32.1594,-61.4736
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Trigo,700,-32.1594,-61.4736
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Sorgo,100,-32.1594,-61.4736
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Girasol,150,-32.1594,-61.4736
+Cañada de Gómez,Cañada de Gómez,Santa Fe,Cebada,150,-32.1594,-61.4736
+Venado Tuerto,General López,Santa Fe,Soja,1200,-33.7467,-61.97
+Venado Tuerto,General López,Santa Fe,Maíz,800,-33.7467,-61.97
+Venado Tuerto,General López,Santa Fe,Trigo,600,-33.7467,-61.97
+Venado Tuerto,General López,Santa Fe,Sorgo,200,-33.7467,-61.97
+Venado Tuerto,General López,Santa Fe,Girasol,120,-33.7467,-61.97
+Venado Tuerto,General López,Santa Fe,Cebada,120,-33.7467,-61.97
+Rufino,Castellanos,Santa Fe,Soja,900,-33.9167,-61.4167
+Rufino,Castellanos,Santa Fe,Maíz,600,-33.9167,-61.4167
+Rufino,Castellanos,Santa Fe,Trigo,500,-33.9167,-61.4167
+Rufino,Castellanos,Santa Fe,Sorgo,180,-33.9167,-61.4167
+Rufino,Castellanos,Santa Fe,Girasol,110,-33.9167,-61.4167
+Rufino,Castellanos,Santa Fe,Cebada,120,-33.9167,-61.4167
+Casilda,Caseros,Santa Fe,Soja,600,-33.0228,-61.1876
+Casilda,Caseros,Santa Fe,Maíz,350,-33.0228,-61.1876
+Casilda,Caseros,Santa Fe,Trigo,280,-33.0228,-61.1876
+Casilda,Caseros,Santa Fe,Sorgo,90,-33.0228,-61.1876
+Casilda,Caseros,Santa Fe,Girasol,70,-33.0228,-61.1876
+Casilda,Caseros,Santa Fe,Cebada,70,-33.0228,-61.1876
+Armstrong,Melero,Santa Fe,Soja,600,-32.8167,-61.8833
+Armstrong,Melero,Santa Fe,Maíz,300,-32.8167,-61.8833
+Armstrong,Melero,Santa Fe,Trigo,350,-32.8167,-61.8833
+Armstrong,Melero,Santa Fe,Sorgo,80,-32.8167,-61.8833
+Armstrong,Melero,Santa Fe,Girasol,60,-32.8167,-61.8833
+Armstrong,Melero,Santa Fe,Cebada,90,-32.8167,-61.8833
+Murphy,Castellanos,Santa Fe,Soja,450,-33.1097,-61.1878
+Murphy,Castellanos,Santa Fe,Maíz,280,-33.1097,-61.1878
+Murphy,Castellanos,Santa Fe,Trigo,220,-33.1097,-61.1878
+Murphy,Castellanos,Santa Fe,Sorgo,70,-33.1097,-61.1878
+Murphy,Castellanos,Santa Fe,Girasol,50,-33.1097,-61.1878
+Murphy,Castellanos,Santa Fe,Cebada,60,-33.1097,-61.1878
+San Genaro,Iriondo,Santa Fe,Soja,420,-32.3667,-61.3667
+San Genaro,Iriondo,Santa Fe,Maíz,250,-32.3667,-61.3667
+San Genaro,Iriondo,Santa Fe,Trigo,250,-32.3667,-61.3667
+San Genaro,Iriondo,Santa Fe,Sorgo,70,-32.3667,-61.3667
+San Genaro,Iriondo,Santa Fe,Girasol,60,-32.3667,-61.3667
+San Genaro,Iriondo,Santa Fe,Cebada,60,-32.3667,-61.3667
+Hughes,General López,Santa Fe,Soja,380,-33.75,-60.7333
+Hughes,General López,Santa Fe,Maíz,280,-33.75,-60.7333
+Hughes,General López,Santa Fe,Trigo,250,-33.75,-60.7333
+Hughes,General López,Santa Fe,Sorgo,80,-33.75,-60.7333
+Hughes,General López,Santa Fe,Girasol,50,-33.75,-60.7333
+Hughes,General López,Santa Fe,Cebada,70,-33.75,-60.7333
+Wheelwright,Caseros,Santa Fe,Soja,250,-33.5,-61.0167
+Wheelwright,Caseros,Santa Fe,Maíz,200,-33.5,-61.0167
+Wheelwright,Caseros,Santa Fe,Trigo,200,-33.5,-61.0167
+Wheelwright,Caseros,Santa Fe,Sorgo,60,-33.5,-61.0167
+Wheelwright,Caseros,Santa Fe,Girasol,40,-33.5,-61.0167
+Wheelwright,Caseros,Santa Fe,Cebada,50,-33.5,-61.0167
+Tostado,General López,Santa Fe,Soja,300,-33.5833,-61.6667
+Tostado,General López,Santa Fe,Maíz,220,-33.5833,-61.6667
+Tostado,General López,Santa Fe,Trigo,200,-33.5833,-61.6667
+Tostado,General López,Santa Fe,Sorgo,60,-33.5833,-61.6667
+Tostado,General López,Santa Fe,Girasol,50,-33.5833,-61.6667
+Tostado,General López,Santa Fe,Cebada,50,-33.5833,-61.6667
+Coronda,Coronda,Santa Fe,Soja,300,-31.9333,-60.9333
+Coronda,Coronda,Santa Fe,Maíz,200,-31.9333,-60.9333
+Coronda,Coronda,Santa Fe,Trigo,230,-31.9333,-60.9333
+Coronda,Coronda,Santa Fe,Sorgo,60,-31.9333,-60.9333
+Coronda,Coronda,Santa Fe,Girasol,55,-31.9333,-60.9333
+Coronda,Coronda,Santa Fe,Cebada,60,-31.9333,-60.9333
+Elortondo,Iriondo,Santa Fe,Soja,280,-32.0833,-61.0833
+Elortondo,Iriondo,Santa Fe,Maíz,170,-32.0833,-61.0833
+Elortondo,Iriondo,Santa Fe,Trigo,160,-32.0833,-61.0833
+Elortondo,Iriondo,Santa Fe,Sorgo,50,-32.0833,-61.0833
+Elortondo,Iriondo,Santa Fe,Girasol,45,-32.0833,-61.0833
+Elortondo,Iriondo,Santa Fe,Cebada,45,-32.0833,-61.0833
+Salto Grande,Iriondo,Santa Fe,Soja,320,-32.4333,-60.9833
+Salto Grande,Iriondo,Santa Fe,Maíz,180,-32.4333,-60.9833
+Salto Grande,Iriondo,Santa Fe,Trigo,160,-32.4333,-60.9833
+Salto Grande,Iriondo,Santa Fe,Sorgo,50,-32.4333,-60.9833
+Salto Grande,Iriondo,Santa Fe,Girasol,45,-32.4333,-60.9833
+Salto Grande,Iriondo,Santa Fe,Cebada,45,-32.4333,-60.9833
+Gálvez,San Jerónimo,Santa Fe,Soja,280,-31.9667,-61.1
+Gálvez,San Jerónimo,Santa Fe,Maíz,160,-31.9667,-61.1
+Gálvez,San Jerónimo,Santa Fe,Trigo,150,-31.9667,-61.1
+Gálvez,San Jerónimo,Santa Fe,Sorgo,45,-31.9667,-61.1
+Gálvez,San Jerónimo,Santa Fe,Girasol,45,-31.9667,-61.1
+Gálvez,San Jerónimo,Santa Fe,Cebada,45,-31.9667,-61.1
+Firmat,General López,Santa Fe,Soja,200,-31.9756,-61.1289
+Firmat,General López,Santa Fe,Maíz,120,-31.9756,-61.1289
+Firmat,General López,Santa Fe,Trigo,130,-31.9756,-61.1289
+Firmat,General López,Santa Fe,Sorgo,40,-31.9756,-61.1289
+Firmat,General López,Santa Fe,Girasol,35,-31.9756,-61.1289
+Firmat,General López,Santa Fe,Cebada,40,-31.9756,-61.1289
+Alcorta,Coronda,Santa Fe,Soja,230,-31.5833,-60.9833
+Alcorta,Coronda,Santa Fe,Maíz,130,-31.5833,-60.9833
+Alcorta,Coronda,Santa Fe,Trigo,130,-31.5833,-60.9833
+Alcorta,Coronda,Santa Fe,Sorgo,40,-31.5833,-60.9833
+Alcorta,Coronda,Santa Fe,Girasol,40,-31.5833,-60.9833
+Alcorta,Coronda,Santa Fe,Cebada,40,-31.5833,-60.9833
+Chovet,San Lorenzo,Santa Fe,Soja,220,-32.68,-60.93
+Chovet,San Lorenzo,Santa Fe,Maíz,140,-32.68,-60.93
+Chovet,San Lorenzo,Santa Fe,Trigo,130,-32.68,-60.93
+Chovet,San Lorenzo,Santa Fe,Sorgo,40,-32.68,-60.93
+Chovet,San Lorenzo,Santa Fe,Girasol,40,-32.68,-60.93
+Chovet,San Lorenzo,Santa Fe,Cebada,35,-32.68,-60.93
+Teodelina,General López,Santa Fe,Soja,200,-32.9,-61.2833
+Teodelina,General López,Santa Fe,Maíz,120,-32.9,-61.2833
+Teodelina,General López,Santa Fe,Trigo,120,-32.9,-61.2833
+Teodelina,General López,Santa Fe,Sorgo,35,-32.9,-61.2833
+Teodelina,General López,Santa Fe,Girasol,35,-32.9,-61.2833
+Teodelina,General López,Santa Fe,Cebada,35,-32.9,-61.2833
+Pueblo San José,Iriondo,Santa Fe,Soja,150,-32.5903,-60.7437
+Pueblo San José,Iriondo,Santa Fe,Maíz,120,-32.5903,-60.7437
+Pueblo San José,Iriondo,Santa Fe,Trigo,110,-32.5903,-60.7437
+Pueblo San José,Iriondo,Santa Fe,Sorgo,40,-32.5903,-60.7437
+Pueblo San José,Iriondo,Santa Fe,Girasol,40,-32.5903,-60.7437
+Pueblo San José,Iriondo,Santa Fe,Cebada,35,-32.5903,-60.7437
+Santa Fe,La Capital,Santa Fe,Soja,250,-31.6333,-60.7
+Santa Fe,La Capital,Santa Fe,Maíz,300,-31.6333,-60.7
+Santa Fe,La Capital,Santa Fe,Trigo,300,-31.6333,-60.7
+Santa Fe,La Capital,Santa Fe,Sorgo,100,-31.6333,-60.7
+Santa Fe,La Capital,Santa Fe,Girasol,80,-31.6333,-60.7
+Santa Fe,La Capital,Santa Fe,Cebada,100,-31.6333,-60.7
+Arribeños,General San Martín,Córdoba,Soja,300,-32.8306,-62.0958
+Arribeños,General San Martín,Córdoba,Maíz,180,-32.8306,-62.0958
+Arribeños,General San Martín,Córdoba,Trigo,150,-32.8306,-62.0958
+Arribeños,General San Martín,Córdoba,Sorgo,50,-32.8306,-62.0958
+Arribeños,General San Martín,Córdoba,Girasol,40,-32.8306,-62.0958
+Arribeños,General San Martín,Córdoba,Cebada,40,-32.8306,-62.0958
+Justiniano Posse,General San Martín,Córdoba,Soja,250,-32.2514,-62.065
+Justiniano Posse,General San Martín,Córdoba,Maíz,150,-32.2514,-62.065
+Justiniano Posse,General San Martín,Córdoba,Trigo,130,-32.2514,-62.065
+Justiniano Posse,General San Martín,Córdoba,Sorgo,45,-32.2514,-62.065
+Justiniano Posse,General San Martín,Córdoba,Girasol,35,-32.2514,-62.065
+Justiniano Posse,General San Martín,Córdoba,Cebada,35,-32.2514,-62.065
+General Roca,General Alvear,Buenos Aires,Soja,280,-32.8,-61.0333
+General Roca,General Alvear,Buenos Aires,Maíz,160,-32.8,-61.0333
+General Roca,General Alvear,Buenos Aires,Trigo,140,-32.8,-61.0333
+General Roca,General Alvear,Buenos Aires,Sorgo,45,-32.8,-61.0333
+General Roca,General Alvear,Buenos Aires,Girasol,40,-32.8,-61.0333
+General Roca,General Alvear,Buenos Aires,Cebada,40,-32.8,-61.0333
