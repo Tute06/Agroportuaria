@@ -4,7 +4,7 @@
 
 Agroportuaria conecta la información del viaje con la capacidad de recepción de la terminal. La propuesta combina datos procesados, tráfico, geolocalización y machine learning para responder tres preguntas: **qué grano viene, cuándo llega y dónde puede recibirse**.
 
-[Conocé la propuesta](https://tute06.github.io/Agroportuaria/) · [Abrí la Demo Interactiva](https://tute06.github.io/Agroportuaria/demo/index.html)
+[Conocé la propuesta](https://tute06.github.io/Agroportuaria/) · [Abrí la Demo Interactiva](https://tute06.github.io/Agroportuaria/demo/index.html) · [Documentación](https://docs.google.com/presentation/d/1hxXzQSkG_HVDueIrTNo2ASBMGADZQAqA/edit?usp=sharing&ouid=109249245337737931991&rtpof=true&sd=true)
 
 ## El problema
 
