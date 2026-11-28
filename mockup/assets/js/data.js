@@ -1,5 +1,5 @@
 /* =============================================================================
-   data.js — datasets del mockup "Puerto Digital · Gran Rosario"
+   data.js — datasets de la Demo Interactiva "Puerto Digital · Gran Rosario"
    Datos SINTÉTICOS calibrados para parecer reales (no son oficiales).
    Puerto / municipio / crop / road network.
    ============================================================================= */

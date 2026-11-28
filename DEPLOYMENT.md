@@ -11,4 +11,4 @@ El owner del repositorio puede publicarla desde:
 
 URL esperada después de habilitar Pages: https://tute06.github.io/Agroportuaria/
 
-Los ejemplos son conceptuales y no se conectan a un modelo entrenado ni a datos reales. El mockup operativo está en `mockup/index.html` y la landing lo enlaza desde su sección de demo. Ambos se publican con la misma configuración de Pages. El mockup no requiere un backend: la simulación corre en el navegador y los fondos cartográficos se solicitan a proveedores externos, con una alternativa vectorial local.
+Los ejemplos son conceptuales y no se conectan a un modelo entrenado ni a datos reales. La Demo Interactiva está en `mockup/index.html` y la landing lo enlaza desde su sección de demo. Ambos se publican con la misma configuración de Pages. La Demo Interactiva no requiere un backend: la simulación corre en el navegador y los fondos cartográficos se solicitan a proveedores externos, con una alternativa vectorial local.

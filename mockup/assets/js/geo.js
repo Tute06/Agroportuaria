@@ -1,5 +1,5 @@
 /* =============================================================================
-   geo.js — grafo viario, geometría de rutas y ruteo (Dijkstra) del mockup.
+   geo.js — grafo viario, geometría de rutas y ruteo (Dijkstra) de la Demo Interactiva.
    Todo corre en el navegador y también en Node (para test headless).
    ============================================================================= */
 (function (global) {

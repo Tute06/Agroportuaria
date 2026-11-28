@@ -132,9 +132,9 @@
   function metadata() {
     return {
       dataset: 'puertos-gran-rosario-trafico-camiones',
-      version: '0.1-mockup',
+      version: '0.1-demo',
       licencia: 'CC-BY 4.0',
-      actualizacion: 'tiempo real (mockup)',
+      actualizacion: 'tiempo real (Demo Interactiva)',
       cobertura: {
         provincia: 'Santa Fe',
         municipios: D.MUNICIPALITIES.length,

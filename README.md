@@ -4,7 +4,7 @@
 
 Agroportuaria conecta la información del viaje con la capacidad de recepción de la terminal. La propuesta combina datos procesados, tráfico, geolocalización y machine learning para responder tres preguntas: **qué grano viene, cuándo llega y dónde puede recibirse**.
 
-[Conocé la propuesta](https://tute06.github.io/Agroportuaria/) · [Abrí el mockup operativo](https://tute06.github.io/Agroportuaria/mockup/index.html)
+[Conocé la propuesta](https://tute06.github.io/Agroportuaria/) · [Abrí la Demo Interactiva](https://tute06.github.io/Agroportuaria/mockup/index.html)
 
 ## El problema
 
@@ -54,7 +54,7 @@ El conductor participa con un registro inicial mediante CPE o CTG, visibilidad d
 
 ## Estado del proyecto
 
-Este repositorio contiene la **landing y demostraciones conceptuales para el hackathon**: los escenarios de capacidad de silos y espera en playa, y un **mockup operativo** separado en `mockup/`, con mapa, simulación de camiones, balance de granos y abastecimiento de buques. La landing enlaza al mockup y ambos funcionan como sitios estáticos.
+Este repositorio contiene la **landing y demostraciones conceptuales para el hackathon**: los escenarios de capacidad de silos y espera en playa, y una **Demo Interactiva** separada en `mockup/`, con mapa, simulación de camiones, balance de granos y abastecimiento de buques. La landing enlaza a la Demo Interactiva y ambos funcionan como sitios estáticos.
 
 El prototipo explica la experiencia y las decisiones que buscamos habilitar. **Todavía no está conectado a datos operativos reales, a sistemas de CPE/CTG ni a un modelo de machine learning entrenado.** El seguimiento en tiempo real y las predicciones descriptas forman parte de la solución propuesta.
 

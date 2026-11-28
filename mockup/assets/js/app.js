@@ -1,5 +1,5 @@
 /* =============================================================================
-   app.js — UI del mockup "Puerto Digital · Gran Rosario"
+   app.js — UI de la Demo Interactiva "Puerto Digital · Gran Rosario"
    ============================================================================= */
 (function () {
   'use strict';
